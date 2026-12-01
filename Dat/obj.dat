@@ -64553,8 +64553,13 @@ MaxDef=0
 MinDef=0
 
 [OBJ6240] 'Reconstruido de localindex oficial 2026-06-08; logica server pendiente (repo capado)
+it_Texto=Skin per la testa. Serve Premium per salvarla e usarla, e un elmo equipaggiato per vederla.
+fr_Texto=Skin de tête. Premium est requis pour la conserver et l'utiliser, et un casque équipé pour la voir.
+pt_Texto=Skin de cabeça. Requer Premium para guardá-la e usá-la, e um capacete equipado para vê-la.
+en_Texto=Head skin. Requires Premium to store and use it, and an equipped helmet to see it.
+Instransferible=1
 Name=Gorro Navideño
-Texto=¡Feliz Navidad! Objeto consumible.
+Texto=Skin de cabeza. Necesitás Premium para guardarla y usarla, y un casco equipado para verla.
 GrhIndex=11422
 ObjType=41
 Anim=319
@@ -70126,20 +70131,21 @@ pt_Name=Hood Wolf
 pt_Texto=Hood Wolf
 
 [OBJ5030] 'Reconstruido de localindex oficial 2026-06-08; logica server pendiente (repo capado)
+NFT=1
 Name=Capucha de Reno
-Texto=Reindeer Hood
+Texto=Skin de cabeza. Necesitás Premium para guardarla y usarla, y un casco equipado para verla.
 GrhIndex=26538
 ObjType=41
 Anim=258
 Valor=600
 en_Name=Reindeer Hood
-en_Texto=Reindeer Hood
+en_Texto=Head skin. Requires Premium to store and use it, and an equipped helmet to see it.
 fr_Name=Reno Hood
-fr_Texto=Capot de renne
+fr_Texto=Skin de tête. Premium est requis pour la conserver et l'utiliser, et un casque équipé pour la voir.
 it_Name=Hood Reno
-it_Texto=Cappuccio di renna
+it_Texto=Skin per la testa. Serve Premium per salvarla e usarla, e un elmo equipaggiato per vederla.
 pt_Name=Reno Hood
-pt_Texto=Hood de rena
+pt_Texto=Skin de cabeça. Requer Premium para guardá-la e usá-la, e um capacete equipado para vê-la.
 
 [OBJ5031] 'Reconstruido de localindex oficial 2026-06-08; logica server pendiente (repo capado)
 Name=Máscara de Lobo
@@ -70158,20 +70164,21 @@ pt_Name=Máscara de lobo
 pt_Texto=Máscara de lobo
 
 [OBJ5032] 'Reconstruido de localindex oficial 2026-06-08; logica server pendiente (repo capado)
+NFT=1
 Name=Capucha de Reno Dorada
-Texto=Golden Reindeer Hood
+Texto=Skin de cabeza. Necesitás Premium para guardarla y usarla, y un casco equipado para verla.
 GrhIndex=26540
 ObjType=41
 Anim=260
 Valor=600
 en_Name=Golden Reindeer Hood
-en_Texto=Golden Reindeer Hood
+en_Texto=Head skin. Requires Premium to store and use it, and an equipped helmet to see it.
 fr_Name=Hotte des rennes d'or
-fr_Texto=Hotte des rennes dorés
+fr_Texto=Skin de tête. Premium est requis pour la conserver et l'utiliser, et un casque équipé pour la voir.
 it_Name=Cappuccio di renna d'oro
-it_Texto=Cappuccio di renna d'oro
+it_Texto=Skin per la testa. Serve Premium per salvarla e usarla, e un elmo equipaggiato per vederla.
 pt_Name=Hood de rena dourada
-pt_Texto=Hood de rena dourada
+pt_Texto=Skin de cabeça. Requer Premium para guardá-la e usá-la, e um capacete equipado para vê-la.
 
 [OBJ5033] 'Reconstruido de localindex oficial 2026-06-08; logica server pendiente (repo capado)
 Name=Máscara del Jarl
@@ -78362,8 +78369,13 @@ MaxDef=0
 MinDef=0
 
 [OBJ6252] 'Reconstruido de localindex oficial 2026-06-08; logica server pendiente (repo capado)
+it_Texto=Skin per arma. Serve Premium per salvarla e usarla, e un'arma equipaggiata per vederla.
+fr_Texto=Skin d'arme. Premium est requis pour la conserver et l'utiliser, et une arme équipée pour la voir.
+pt_Texto=Skin de arma. Requer Premium para guardá-la e usá-la, e uma arma equipada para vê-la.
+en_Texto=Weapon skin. Requires Premium to store and use it, and an equipped weapon to see it.
+NFT=1
 Name=Bastón Navideño
-Texto=Objeto consumible.
+Texto=Skin de arma. Necesitás Premium para guardarla y usarla, y un arma equipada para verla.
 GrhIndex=18437
 ObjType=42
 Valor=3000
@@ -78374,8 +78386,13 @@ MinHit=0
 Anim=206
 
 [OBJ6253] 'Reconstruido de localindex oficial 2026-06-08; logica server pendiente (repo capado)
+it_Texto=Skin per arma. Serve Premium per salvarla e usarla, e un'arma equipaggiata per vederla.
+fr_Texto=Skin d'arme. Premium est requis pour la conserver et l'utiliser, et une arme équipée pour la voir.
+pt_Texto=Skin de arma. Requer Premium para guardá-la e usá-la, e uma arma equipada para vê-la.
+en_Texto=Weapon skin. Requires Premium to store and use it, and an equipped weapon to see it.
+NFT=1
 Name=Daga Navideña
-Texto=Objeto consumible.
+Texto=Skin de arma. Necesitás Premium para guardarla y usarla, y un arma equipada para verla.
 GrhIndex=18432
 ObjType=42
 Valor=3000
@@ -78386,8 +78403,13 @@ MinHit=0
 Anim=199
 
 [OBJ6254] 'Reconstruido de localindex oficial 2026-06-08; logica server pendiente (repo capado)
+it_Texto=Skin per arma. Serve Premium per salvarla e usarla, e un'arma equipaggiata per vederla.
+fr_Texto=Skin d'arme. Premium est requis pour la conserver et l'utiliser, et une arme équipée pour la voir.
+pt_Texto=Skin de arma. Requer Premium para guardá-la e usá-la, e uma arma equipada para vê-la.
+en_Texto=Weapon skin. Requires Premium to store and use it, and an equipped weapon to see it.
+NFT=1
 Name=Arco Navideño
-Texto=Objeto consumible.
+Texto=Skin de arma. Necesitás Premium para guardarla y usarla, y un arma equipada para verla.
 GrhIndex=17785
 ObjType=42
 Valor=3000
@@ -78398,8 +78420,13 @@ MinHit=0
 Anim=210
 
 [OBJ6255] 'Reconstruido de localindex oficial 2026-06-08; logica server pendiente (repo capado)
+it_Texto=Skin per arma. Serve Premium per salvarla e usarla, e un'arma equipaggiata per vederla.
+fr_Texto=Skin d'arme. Premium est requis pour la conserver et l'utiliser, et une arme équipée pour la voir.
+pt_Texto=Skin de arma. Requer Premium para guardá-la e usá-la, e uma arma equipada para vê-la.
+en_Texto=Weapon skin. Requires Premium to store and use it, and an equipped weapon to see it.
+NFT=1
 Name=Hacha de Guerra Navideña
-Texto=Objeto consumible.
+Texto=Skin de arma. Necesitás Premium para guardarla y usarla, y un arma equipada para verla.
 GrhIndex=17986
 ObjType=42
 Valor=3000

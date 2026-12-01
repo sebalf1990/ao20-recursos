@@ -4,7 +4,7 @@ NUMLOCALEMSG=9094
 NUMMAPAS=750
 NUMNPCS=9063
 NUMOBJS=9237
-NUMQUESTS=905
+NUMQUESTS=906
 NUMSUGERENCIAS=6
 
 [MODRAZA]
@@ -3968,6 +3968,14 @@ DescFinal=The hundred arrows disassembled on the table, the gold locked in the s
 Repetible=0
 RequiredLevel=40
 PosMap=34
+
+[QUEST906]
+Nombre=A Gift from Santa Claus
+Desc=Ho, ho, ho! I have a Christmas hat for you. Accept the gift, free up one inventory slot and talk to me again. Use the hat to store it in your skins: it requires Premium, which is free until December 31. Without Premium it stays stored but hidden. Equip a helmet to see it on your character.
+DescFinal=Merry Christmas! Remember to use the hat by December 31 to store it in your skins. It cannot be sold or given to another player.
+Repetible=0
+RequiredLevel=1
+PosMap=1
 
 [NPC1]
 Name=John XXI <Priest>
@@ -54339,8 +54347,8 @@ MaxDef=0
 MinDef=0
 
 [OBJ6240]
+Texto=Head skin. Requires Premium to store and use it, and an equipped helmet to see it.
 Name=Gorro Navideño
-Texto=¡Feliz Navidad! Objeto consumible.
 GrhIndex=11422
 ObjType=41
 Valor=0
@@ -54905,7 +54913,7 @@ Valor=600
 
 [OBJ5030]
 Name=Reindeer Hood
-Texto=Reindeer Hood
+Texto=Head skin. Requires Premium to store and use it, and an equipped helmet to see it.
 GrhIndex=26538
 ObjType=41
 Valor=600
@@ -54919,7 +54927,7 @@ Valor=600
 
 [OBJ5032]
 Name=Golden Reindeer Hood
-Texto=Golden Reindeer Hood
+Texto=Head skin. Requires Premium to store and use it, and an equipped helmet to see it.
 GrhIndex=26540
 ObjType=41
 Valor=600
@@ -60583,8 +60591,8 @@ MaxDef=0
 MinDef=0
 
 [OBJ6252]
+Texto=Weapon skin. Requires Premium to store and use it, and an equipped weapon to see it.
 Name=Bastón Navideño
-Texto=Objeto consumible.
 GrhIndex=18437
 ObjType=42
 Valor=3000
@@ -60592,8 +60600,8 @@ MaxHit=0
 MinHit=0
 
 [OBJ6253]
+Texto=Weapon skin. Requires Premium to store and use it, and an equipped weapon to see it.
 Name=Daga Navideña
-Texto=Objeto consumible.
 GrhIndex=18432
 ObjType=42
 Valor=3000
@@ -60601,8 +60609,8 @@ MaxHit=0
 MinHit=0
 
 [OBJ6254]
+Texto=Weapon skin. Requires Premium to store and use it, and an equipped weapon to see it.
 Name=Arco Navideño
-Texto=Objeto consumible.
 GrhIndex=17785
 ObjType=42
 Valor=3000
@@ -60610,8 +60618,8 @@ MaxHit=0
 MinHit=0
 
 [OBJ6255]
+Texto=Weapon skin. Requires Premium to store and use it, and an equipped weapon to see it.
 Name=Hacha de Guerra Navideña
-Texto=Objeto consumible.
 GrhIndex=17986
 ObjType=42
 Valor=3000

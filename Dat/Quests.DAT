@@ -1,5 +1,5 @@
 [INIT]
-NumQuests=905
+NumQuests=906
 
 [QUEST1]
 Nombre=Descanso Final
@@ -5189,3 +5189,27 @@ fr_DescFinal=Les cent fleches demontees sur la table, l'or enferme dans le coffr
 it_Nombre=La Freccia Perfetta
 it_Desc=L'Ebanista passa la mano lungo un'asta di legno elfico, verificandone la rettitudine controluce. "Una vita intera a intagliare frecce e solo ora ne ho fatta una davvero perfetta. Portami 100 Frecce Elfiche -per smontarle e studiarne la fibra- e 500.000 monete d'oro per comprare gli attrezzi fini che mi mancano, e ti insegnero a fabbricare la freccia Superiore: quella che nessun arciere di questo mondo puo eguagliare."
 it_DescFinal=Le cento frecce smontate sul tavolo, l'oro chiuso nella cassaforte. L'Ebanista sorride per la prima volta. "Eccola: la ricetta della freccia perfetta. Che voli dritta, Lavoratore."
+
+[QUEST906]
+Nombre=Un regalo de Papá Noel
+Desc=¡Jo, jo, jo! Tengo un gorro navideño para vos. Aceptá el regalo, dejá un lugar libre en el inventario y volvé a hablarme. Usá el gorro para guardarlo en tus skins: hace falta Premium, que es gratis hasta el 31 de diciembre. Cuando ya no tengas Premium, queda guardado pero no se ve. Para verlo puesto, equipá un casco.
+DescFinal=¡Feliz Navidad! Acordate de usar el gorro hasta el 31 de diciembre para guardarlo en tus skins. No se puede vender ni pasar a otro jugador.
+Repetible=0
+RequiredLevel=1
+RewardEXP=0
+RewardGLD=0
+RewardOBJs=1
+RewardOBJ1=6240-1
+PosMap=1
+en_Nombre=A Gift from Santa Claus
+en_Desc=Ho, ho, ho! I have a Christmas hat for you. Accept the gift, free up one inventory slot and talk to me again. Use the hat to store it in your skins: it requires Premium, which is free until December 31. Without Premium it stays stored but hidden. Equip a helmet to see it on your character.
+en_DescFinal=Merry Christmas! Remember to use the hat by December 31 to store it in your skins. It cannot be sold or given to another player.
+pt_Nombre=Um presente do Papai Noel
+pt_Desc=Ho, ho, ho! Tenho um gorro de Natal para você. Aceite o presente, deixe um espaço livre no inventário e fale comigo de novo. Use o gorro para guardá-lo nas suas skins: é preciso ter Premium, que é grátis até 31 de dezembro. Sem Premium, ele fica guardado, mas não aparece. Para vê-lo, equipe um capacete.
+pt_DescFinal=Feliz Natal! Lembre-se de usar o gorro até 31 de dezembro para guardá-lo nas suas skins. Ele não pode ser vendido nem passado a outro jogador.
+fr_Nombre=Un cadeau du Père Noël
+fr_Desc=Ho, ho, ho ! J'ai un bonnet de Noël pour toi. Accepte le cadeau, libère une place dans ton inventaire et reviens me parler. Utilise le bonnet pour l'ajouter à tes skins : il faut Premium, gratuit jusqu'au 31 décembre. Sans Premium, il reste conservé mais n'apparaît pas. Équipe un casque pour le voir.
+fr_DescFinal=Joyeux Noël ! Pense à utiliser le bonnet avant la fin du 31 décembre pour l'ajouter à tes skins. Il ne peut être ni vendu ni donné à un autre joueur.
+it_Nombre=Un regalo di Babbo Natale
+it_Desc=Oh, oh, oh! Ho un cappello di Natale per te. Accetta il regalo, libera uno spazio nell'inventario e torna a parlarmi. Usa il cappello per salvarlo tra le tue skin: serve Premium, gratis fino al 31 dicembre. Senza Premium resta salvato ma non si vede. Per vederlo, equipaggia un elmo.
+it_DescFinal=Buon Natale! Ricorda di usare il cappello entro il 31 dicembre per salvarlo tra le tue skin. Non può essere venduto né ceduto a un altro giocatore.

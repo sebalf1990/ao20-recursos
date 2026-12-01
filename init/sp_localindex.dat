@@ -4,7 +4,7 @@ NUMLOCALEMSG=9094
 NUMMAPAS=750
 NUMNPCS=9063
 NUMOBJS=9237
-NUMQUESTS=905
+NUMQUESTS=906
 NUMSUGERENCIAS=6
 
 [MODRAZA]
@@ -1677,6 +1677,14 @@ DescFinal=Las cien flechas desarmadas sobre la mesa, el oro guardado en la caja 
 Repetible=0
 RequiredLevel=40
 PosMap=34
+
+[QUEST906]
+Nombre=Un regalo de Papá Noel
+Desc=¡Jo, jo, jo! Tengo un gorro navideño para vos. Aceptá el regalo, dejá un lugar libre en el inventario y volvé a hablarme. Usá el gorro para guardarlo en tus skins: hace falta Premium, que es gratis hasta el 31 de diciembre. Cuando ya no tengas Premium, queda guardado pero no se ve. Para verlo puesto, equipá un casco.
+DescFinal=¡Feliz Navidad! Acordate de usar el gorro hasta el 31 de diciembre para guardarlo en tus skins. No se puede vender ni pasar a otro jugador.
+Repetible=0
+RequiredLevel=1
+PosMap=1
 
 [NPC1]
 Name=Juan XXI <Sacerdote>
@@ -51924,7 +51932,7 @@ MinDef=0
 
 [OBJ6240]
 Name=Gorro Navideño
-Texto=¡Feliz Navidad! Objeto consumible.
+Texto=Skin de cabeza. Necesitás Premium para guardarla y usarla, y un casco equipado para verla.
 GrhIndex=11422
 ObjType=41
 Valor=0
@@ -52489,7 +52497,7 @@ Valor=600
 
 [OBJ5030]
 Name=Capucha de Reno
-Texto=Reindeer Hood
+Texto=Skin de cabeza. Necesitás Premium para guardarla y usarla, y un casco equipado para verla.
 GrhIndex=26538
 ObjType=41
 Valor=600
@@ -52503,7 +52511,7 @@ Valor=600
 
 [OBJ5032]
 Name=Capucha de Reno Dorada
-Texto=Golden Reindeer Hood
+Texto=Skin de cabeza. Necesitás Premium para guardarla y usarla, y un casco equipado para verla.
 GrhIndex=26540
 ObjType=41
 Valor=600
@@ -58168,7 +58176,7 @@ MinDef=0
 
 [OBJ6252]
 Name=Bastón Navideño
-Texto=Objeto consumible.
+Texto=Skin de arma. Necesitás Premium para guardarla y usarla, y un arma equipada para verla.
 GrhIndex=18437
 ObjType=42
 Valor=3000
@@ -58177,7 +58185,7 @@ MinHit=0
 
 [OBJ6253]
 Name=Daga Navideña
-Texto=Objeto consumible.
+Texto=Skin de arma. Necesitás Premium para guardarla y usarla, y un arma equipada para verla.
 GrhIndex=18432
 ObjType=42
 Valor=3000
@@ -58186,7 +58194,7 @@ MinHit=0
 
 [OBJ6254]
 Name=Arco Navideño
-Texto=Objeto consumible.
+Texto=Skin de arma. Necesitás Premium para guardarla y usarla, y un arma equipada para verla.
 GrhIndex=17785
 ObjType=42
 Valor=3000
@@ -58195,7 +58203,7 @@ MinHit=0
 
 [OBJ6255]
 Name=Hacha de Guerra Navideña
-Texto=Objeto consumible.
+Texto=Skin de arma. Necesitás Premium para guardarla y usarla, y un arma equipada para verla.
 GrhIndex=17986
 ObjType=42
 Valor=3000

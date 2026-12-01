@@ -4,7 +4,7 @@ NUMLOCALEMSG=9094
 NUMMAPAS=750
 NUMNPCS=9063
 NUMOBJS=9237
-NUMQUESTS=905
+NUMQUESTS=906
 NUMSUGERENCIAS=6
 
 [MODRAZA]
@@ -3991,6 +3991,14 @@ DescFinal=Les cent fleches demontees sur la table, l'or enferme dans le coffre. 
 Repetible=0
 RequiredLevel=40
 PosMap=34
+
+[QUEST906]
+Nombre=Un cadeau du Père Noël
+Desc=Ho, ho, ho ! J'ai un bonnet de Noël pour toi. Accepte le cadeau, libère une place dans ton inventaire et reviens me parler. Utilise le bonnet pour l'ajouter à tes skins : il faut Premium, gratuit jusqu'au 31 décembre. Sans Premium, il reste conservé mais n'apparaît pas. Équipe un casque pour le voir.
+DescFinal=Joyeux Noël ! Pense à utiliser le bonnet avant la fin du 31 décembre pour l'ajouter à tes skins. Il ne peut être ni vendu ni donné à un autre joueur.
+Repetible=0
+RequiredLevel=1
+PosMap=1
 
 [NPC1]
 Name=Juan XXI <Sacerdote>
@@ -54237,8 +54245,8 @@ MaxDef=0
 MinDef=0
 
 [OBJ6240]
+Texto=Skin de tête. Premium est requis pour la conserver et l'utiliser, et un casque équipé pour la voir.
 Name=Gorro Navideño
-Texto=¡Feliz Navidad! Objeto consumible.
 GrhIndex=11422
 ObjType=41
 Valor=0
@@ -54803,7 +54811,7 @@ Valor=600
 
 [OBJ5030]
 Name=Reno Hood
-Texto=Capot de renne
+Texto=Skin de tête. Premium est requis pour la conserver et l'utiliser, et un casque équipé pour la voir.
 GrhIndex=26538
 ObjType=41
 Valor=600
@@ -54817,7 +54825,7 @@ Valor=600
 
 [OBJ5032]
 Name=Hotte des rennes d'or
-Texto=Hotte des rennes dorés
+Texto=Skin de tête. Premium est requis pour la conserver et l'utiliser, et un casque équipé pour la voir.
 GrhIndex=26540
 ObjType=41
 Valor=600
@@ -60481,8 +60489,8 @@ MaxDef=0
 MinDef=0
 
 [OBJ6252]
+Texto=Skin d'arme. Premium est requis pour la conserver et l'utiliser, et une arme équipée pour la voir.
 Name=Bastón Navideño
-Texto=Objeto consumible.
 GrhIndex=18437
 ObjType=42
 Valor=3000
@@ -60490,8 +60498,8 @@ MaxHit=0
 MinHit=0
 
 [OBJ6253]
+Texto=Skin d'arme. Premium est requis pour la conserver et l'utiliser, et une arme équipée pour la voir.
 Name=Daga Navideña
-Texto=Objeto consumible.
 GrhIndex=18432
 ObjType=42
 Valor=3000
@@ -60499,8 +60507,8 @@ MaxHit=0
 MinHit=0
 
 [OBJ6254]
+Texto=Skin d'arme. Premium est requis pour la conserver et l'utiliser, et une arme équipée pour la voir.
 Name=Arco Navideño
-Texto=Objeto consumible.
 GrhIndex=17785
 ObjType=42
 Valor=3000
@@ -60508,8 +60516,8 @@ MaxHit=0
 MinHit=0
 
 [OBJ6255]
+Texto=Skin d'arme. Premium est requis pour la conserver et l'utiliser, et une arme équipée pour la voir.
 Name=Hacha de Guerra Navideña
-Texto=Objeto consumible.
 GrhIndex=17986
 ObjType=42
 Valor=3000

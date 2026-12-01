@@ -20174,6 +20174,8 @@ ReSpawn=0
 ShowName=1
 CollectibleCardIndex=30
 [NPC1615] 'AUTO desde sp_localindex.dat (audit_visual_refs --create-stubs fase B) | cartas: plan 23.005
+NumQuest=1
+QuestNumber1=906
 Name=Papa Noel <Padre de la Navidad>
 Desc=La Nochebuena ha caído sobre Eleusis, pero algo no está bien... Criaturas del frío han salido de los bosques y montañas, robando las galletas sagradas de la Navidad.
 Body=5328
