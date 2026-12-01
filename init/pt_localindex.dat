@@ -2350,6 +2350,8 @@ Msg9091=A arma do alvo não aceita esta família de veneno.
 Msg9092=A arma do alvo já está envenenada.
 Msg9093=Você untou a arma com veneno.
 Msg9094=¬1 untou sua arma com veneno.
+Msg9095=Este personagem foi excluído e não pode mais ser usado.
+Msg9096=A exclusão deste personagem foi cancelada.
 
 [QUEST1]
 Nombre=Descanso final
@@ -17892,30 +17894,30 @@ PielOsoPardo=0
 PielOsoPolar=0
 
 [OBJ36]
-Name=Poção de agilidade
+Name=Doce Amarelo
 texto=Aumente sua agilidade entre 2 e 4 pontos
-GrhIndex=28751
+GrhIndex=38409
 ObjType=11
 Valor=36
 
 [OBJ37]
-Name=Maná Poção
+Name=Doce Azul
 texto=Restaure 5% da sua mana
-GrhIndex=28754
+GrhIndex=38410
 ObjType=11
 Valor=20
 
 [OBJ38]
-Name=Poção da vida
+Name=Doce Vermelho
 texto=Restaurar 27 pontos de vida
-GrhIndex=28748
+GrhIndex=38407
 ObjType=11
 Valor=24
 
 [OBJ39]
-Name=Poção de força
+Name=Doce Verde
 texto=Aumente sua força entre 2 e 5 pontos
-GrhIndex=28752
+GrhIndex=38406
 ObjType=11
 Valor=32
 
@@ -18631,9 +18633,9 @@ ObjType=11
 Valor=1500
 
 [OBJ126]
-Name=Espada de Prata
+Name=Espada de Prata (Natal)
 Texto=Danos 13/19
-GrhIndex=713
+GrhIndex=18438
 ObjType=2
 Valor=19200
 SkHerreria=100
@@ -20162,9 +20164,9 @@ MINARMORPENETRATIONFLAT=5
 EXTRACRITANDSTABCHANCE=5
 
 [OBJ367]
-Name=Dagger +4
+Name=Dagger +4 (Natal)
 Texto=Dano 4/7
-GrhIndex=8493
+GrhIndex=18439
 ObjType=2
 Valor=18000
 SkHerreria=93
@@ -20378,9 +20380,9 @@ LingH=90
 SkHerreria=73
 
 [OBJ400]
-Name=Falcata
+Name=Falcata (Navidad)
 Texto=Dano 12/16
-GrhIndex=1207
+GrhIndex=17788
 ObjType=2
 Valor=16800
 SkHerreria=100
@@ -26789,9 +26791,9 @@ Valor=10
 Texto=Uniforme Imperial de Trabajador de 1ª Jerarquía (Bajos)
 
 [OBJ1246]
-Name=Guerra machado duas bordas
+Name=Guerra machado duas bordas (Natal)
 Texto=Danos 11/17
-GrhIndex=44091
+GrhIndex=17956
 ObjType=2
 Valor=13200
 SkHerreria=93
@@ -29692,10 +29694,10 @@ Valor=1000
 Texto=Daga
 
 [OBJ1788]
-Name=Equipe Incorporada
+Name=Equipe Incorporada (Natal)
 texto=Aumente seu dano mágico em 9%
 Madera=1000
-GrhIndex=35819
+GrhIndex=18436
 ObjType=2
 MinHit=1
 MaxHit=1
@@ -29878,9 +29880,9 @@ MaxHit=15
 MinHit=11
 
 [OBJ1821]
-Name=Folha de Jade
+Name=Folha de Jade (Natal)
 Texto=Duas mãos, não permite que você use um escudo. Dano 12/18
-GrhIndex=8491
+GrhIndex=18433
 ObjType=2
 Valor=13500
 SkHerreria=85
@@ -29911,9 +29913,9 @@ Valor=1000
 Texto=Gran nigromante de la Legión Oscura.
 
 [OBJ1825]
-Name=Manopla de Mithril
+Name=Manopla de Mithril (Natal)
 Texto=Danos 10/12
-GrhIndex=86202
+GrhIndex=18434
 ObjType=2
 Valor=18000
 SkHerreria=100
@@ -30401,10 +30403,10 @@ Municiones=1
 Texto=Danos 11/13
 
 [OBJ1876]
-Name=Arco do caçador
+Name=Arco do caçador (Natal)
 texto=Danos 7/12
 Madera=2000
-GrhIndex=38789
+GrhIndex=17786
 ObjType=2
 MinHit=7
 MaxHit=12

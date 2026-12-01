@@ -2327,6 +2327,8 @@ Msg9091=The target's weapon does not accept this poison family.
 Msg9092=The target's weapon is already poisoned.
 Msg9093=You coated the weapon with poison.
 Msg9094=¬1 coated your weapon with poison.
+Msg9095=This character was deleted and can no longer be used.
+Msg9096=The deletion of this character was cancelled.
 
 [QUEST1]
 Nombre=Final Rest
@@ -17992,29 +17994,29 @@ PielOsoPardo=0
 PielOsoPolar=0
 
 [OBJ36]
-Name=Agility Potion
-GrhIndex=28751
+Name=Yellow Candy
+GrhIndex=38409
 ObjType=11
 Valor=36
 Texto=Increase your agility between 2 and 4 points
 
 [OBJ37]
-Name=Mana Potion
-GrhIndex=28754
+Name=Blue Candy
+GrhIndex=38410
 ObjType=11
 Valor=20
 Texto=Restore 5% of your mana
 
 [OBJ38]
-Name=Health Potion
-GrhIndex=28748
+Name=Red Candy
+GrhIndex=38407
 ObjType=11
 Valor=24
 Texto=Restores 27 Health points
 
 [OBJ39]
-Name=Strength Potion
-GrhIndex=28752
+Name=Green Candy
+GrhIndex=38406
 ObjType=11
 Valor=32
 Texto=Increase your strength between 2 and 5 points
@@ -18731,9 +18733,9 @@ Valor=1500
 Texto=You die when you consume it. Useful for drastic cases.
 
 [OBJ126]
-Name=Silver Sword
+Name=Silver Sword (Christmas)
 Texto=Damage 13/19
-GrhIndex=713
+GrhIndex=18438
 ObjType=2
 Valor=19200
 SkHerreria=100
@@ -20262,9 +20264,9 @@ MINARMORPENETRATIONFLAT=5
 EXTRACRITANDSTABCHANCE=5
 
 [OBJ367]
-Name=Dagger +4
+Name=Dagger +4 (Christmas)
 Texto=Damage 4/7
-GrhIndex=8493
+GrhIndex=18439
 ObjType=2
 Valor=18000
 SkHerreria=93
@@ -20478,9 +20480,9 @@ LingH=90
 SkHerreria=73
 
 [OBJ400]
-Name=Falcata
+Name=Falcata (Navidad)
 Texto=Damage 12/16
-GrhIndex=1207
+GrhIndex=17788
 ObjType=2
 Valor=16800
 SkHerreria=100
@@ -26889,9 +26891,9 @@ Valor=10
 Texto=Uniforme Imperial de Trabajador de 1ª Jerarquía (Bajos)
 
 [OBJ1246]
-Name=Two-Edged War Ax
+Name=Two-Edged War Ax (Christmas)
 Texto=Damage 11/17
-GrhIndex=44091
+GrhIndex=17956
 ObjType=2
 Valor=13200
 SkHerreria=93
@@ -29792,9 +29794,9 @@ Valor=1000
 Texto=Daga
 
 [OBJ1788]
-Name=Embedded Staff
+Name=Embedded Staff (Christmas)
 Madera=1000
-GrhIndex=35819
+GrhIndex=18436
 ObjType=2
 MinHit=1
 MaxHit=1
@@ -29978,9 +29980,9 @@ MaxHit=15
 MinHit=11
 
 [OBJ1821]
-Name=Jade Leaf
+Name=Jade Leaf (Christmas)
 Texto=Two-handed weapon, shield not allowed. Damage 12/18
-GrhIndex=8491
+GrhIndex=18433
 ObjType=2
 Valor=13500
 SkHerreria=85
@@ -30011,9 +30013,9 @@ Valor=1000
 Texto=Great necromancer of the Dark Legion.
 
 [OBJ1825]
-Name=Mithril Knuckle
+Name=Mithril Knuckle (Christmas)
 Texto=Damage 10/12
-GrhIndex=86202
+GrhIndex=18434
 ObjType=2
 Valor=18000
 SkHerreria=100
@@ -30501,9 +30503,9 @@ Municiones=1
 Texto=Damage 11/13
 
 [OBJ1876]
-Name=Hunter's Bow
+Name=Hunter's Bow (Christmas)
 Madera=2000
-GrhIndex=38789
+GrhIndex=17786
 ObjType=2
 MinHit=7
 MaxHit=12

@@ -15580,29 +15580,29 @@ PielOsoPolar=0
 Texto=Vestimenta Común
 
 [OBJ36]
-Name=Poción de Agilidad
-GrhIndex=28751
+Name=Caramelo Amarillo
+GrhIndex=38409
 ObjType=11
 Valor=36
 Texto=Aumenta tu agilidad entre 2 y 4 puntos
 
 [OBJ37]
-Name=Poción de Maná
-GrhIndex=28754
+Name=Caramelo Azul
+GrhIndex=38410
 ObjType=11
 Valor=20
 Texto=Restaura un 5% de tu maná
 
 [OBJ38]
-Name=Poción de Vida
-GrhIndex=28748
+Name=Caramelo Rojo
+GrhIndex=38407
 ObjType=11
 Valor=24
 Texto=Restaura 27 puntos de vida
 
 [OBJ39]
-Name=Poción de Fuerza
-GrhIndex=28752
+Name=Caramelo Verde
+GrhIndex=38406
 ObjType=11
 Valor=32
 Texto=Aumenta tu fuerza entre 2 y 5 puntos
@@ -16319,9 +16319,9 @@ Valor=1500
 Texto=Mueres al consumirla. Útil para casos drásticos.
 
 [OBJ126]
-Name=Espada de Plata
+Name=Espada de Plata (Navidad)
 Texto=Daño 13/19
-GrhIndex=713
+GrhIndex=18438
 ObjType=2
 Valor=19200
 SkHerreria=100
@@ -17850,9 +17850,9 @@ MINARMORPENETRATIONFLAT=5
 EXTRACRITANDSTABCHANCE=5
 
 [OBJ367]
-Name=Daga +4
+Name=Daga +4 (Navidad)
 Texto=Daño 4/7
-GrhIndex=8493
+GrhIndex=18439
 ObjType=2
 Valor=18000
 SkHerreria=93
@@ -18066,9 +18066,9 @@ SkHerreria=73
 Texto=Daño 9/14
 
 [OBJ400]
-Name=Falcata
+Name=Falcata (Navidad)
 Texto=Daño 12/16
-GrhIndex=1207
+GrhIndex=17788
 ObjType=2
 Valor=16800
 SkHerreria=100
@@ -24477,9 +24477,9 @@ Valor=10
 Texto=Uniforme Imperial de Trabajador de 1ª Jerarquía (Bajos)
 
 [OBJ1246]
-Name=Hacha de Guerra Dos Filos
+Name=Hacha de Guerra Dos Filos (Navidad)
 Texto=Daño 11/17
-GrhIndex=44091
+GrhIndex=17956
 ObjType=2
 Valor=13200
 SkHerreria=93
@@ -27380,9 +27380,9 @@ Valor=1000
 Texto=Daga
 
 [OBJ1788]
-Name=Báculo Engarzado
+Name=Báculo Engarzado (Navidad)
 Madera=1000
-GrhIndex=35819
+GrhIndex=18436
 ObjType=2
 MinHit=1
 MaxHit=1
@@ -27566,9 +27566,9 @@ MaxHit=15
 MinHit=11
 
 [OBJ1821]
-Name=Hoja de Jade
+Name=Hoja de Jade (Navidad)
 Texto=Arma de dos manos, no permite usar escudo. Daño 12/18
-GrhIndex=8491
+GrhIndex=18433
 ObjType=2
 Valor=13500
 SkHerreria=85
@@ -27599,9 +27599,9 @@ Valor=1000
 Texto=Gran nigromante de la Legión Oscura.
 
 [OBJ1825]
-Name=Nudillo de Mithril
+Name=Nudillo de Mithril (Navidad)
 Texto=Daño 10/12
-GrhIndex=86202
+GrhIndex=18434
 ObjType=2
 Valor=18000
 SkHerreria=100
@@ -28089,9 +28089,9 @@ Municiones=1
 Texto=Daño 11/13
 
 [OBJ1876]
-Name=Arco de Cazador
+Name=Arco de Cazador (Navidad)
 Madera=2000
-GrhIndex=38789
+GrhIndex=17786
 ObjType=2
 MinHit=7
 MaxHit=12
@@ -64892,6 +64892,8 @@ Msg9091=El arma del objetivo no acepta esta familia de veneno.
 Msg9092=El arma del objetivo ya está envenenada.
 Msg9093=Has untado el arma con veneno.
 Msg9094=¬1 untó tu arma con veneno.
+Msg9095=Este personaje fue borrado y ya no se puede usar.
+Msg9096=Se canceló el borrado de este personaje.
 
 [SP_SUGERENCIAS]
 Sugerencia1=¿Sabías quepodes meditar simplemente tocandotu barra de maná. ¡Probalo!

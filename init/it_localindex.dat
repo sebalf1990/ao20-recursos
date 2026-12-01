@@ -2350,6 +2350,8 @@ Msg9091=L'arma del bersaglio non accetta questa famiglia di veleno.
 Msg9092=L'arma del bersaglio è già avvelenata.
 Msg9093=Hai cosparso l'arma di veleno.
 Msg9094=¬1 ha cosparso la tua arma di veleno.
+Msg9095=Questo personaggio è stato eliminato e non può più essere usato.
+Msg9096=L'eliminazione di questo personaggio è stata annullata.
 
 [QUEST1]
 Nombre=Riposo finale
@@ -17892,30 +17894,30 @@ PielOsoPardo=0
 PielOsoPolar=0
 
 [OBJ36]
-Name=Pozione di agilità
+Name=Caramella gialla
 texto=Aumenta la tua agilità tra 2 e 4 punti
-GrhIndex=28751
+GrhIndex=38409
 ObjType=11
 Valor=36
 
 [OBJ37]
-Name=Pozione di Maná
+Name=Caramella blu
 texto=Ripristina il 5% del tuo mana
-GrhIndex=28754
+GrhIndex=38410
 ObjType=11
 Valor=20
 
 [OBJ38]
-Name=Pozione di vita
+Name=Caramella rossa
 texto=Ripristina 27 punti di vita
-GrhIndex=28748
+GrhIndex=38407
 ObjType=11
 Valor=24
 
 [OBJ39]
-Name=Forzare la pozione
+Name=Caramella verde
 texto=Aumenta la tua forza tra 2 e 5 punti
-GrhIndex=28752
+GrhIndex=38406
 ObjType=11
 Valor=32
 
@@ -18631,9 +18633,9 @@ ObjType=11
 Valor=1500
 
 [OBJ126]
-Name=Spada d'argento
+Name=Spada d'argento (Natale)
 Texto=Danno 13/19
-GrhIndex=713
+GrhIndex=18438
 ObjType=2
 Valor=19200
 SkHerreria=100
@@ -20162,9 +20164,9 @@ MINARMORPENETRATIONFLAT=5
 EXTRACRITANDSTABCHANCE=5
 
 [OBJ367]
-Name=Pugnale +4
+Name=Pugnale +4 (Natale)
 Texto=Danno 4/7
-GrhIndex=8493
+GrhIndex=18439
 ObjType=2
 Valor=18000
 SkHerreria=93
@@ -20378,9 +20380,9 @@ LingH=90
 SkHerreria=73
 
 [OBJ400]
-Name=Falcata
+Name=Falcata (Navidad)
 Texto=Danno 12/16
-GrhIndex=1207
+GrhIndex=17788
 ObjType=2
 Valor=16800
 SkHerreria=100
@@ -26789,9 +26791,9 @@ Valor=10
 Texto=Uniforme Imperial de Trabajador de 1ª Jerarquía (Bajos)
 
 [OBJ1246]
-Name=War Ax Two Edges
+Name=War Ax Two Edges (Natale)
 Texto=Danno 11/17
-GrhIndex=44091
+GrhIndex=17956
 ObjType=2
 Valor=13200
 SkHerreria=93
@@ -29692,10 +29694,10 @@ Valor=1000
 Texto=Daga
 
 [OBJ1788]
-Name=Personale Incorporato
+Name=Personale Incorporato (Natale)
 texto=Aumenta il tuo danno magico dell'9%
 Madera=1000
-GrhIndex=35819
+GrhIndex=18436
 ObjType=2
 MinHit=1
 MaxHit=1
@@ -29878,9 +29880,9 @@ MaxHit=15
 MinHit=11
 
 [OBJ1821]
-Name=Foglia di Giada
+Name=Foglia di Giada (Natale)
 Texto=Due mani, non ti consente di usare uno scudo. Danno 12/18
-GrhIndex=8491
+GrhIndex=18433
 ObjType=2
 Valor=13500
 SkHerreria=85
@@ -29911,9 +29913,9 @@ Valor=1000
 Texto=Gran nigromante de la Legión Oscura.
 
 [OBJ1825]
-Name=Nocca di Mithril
+Name=Nocca di Mithril (Natale)
 Texto=Danno 10/12
-GrhIndex=86202
+GrhIndex=18434
 ObjType=2
 Valor=18000
 SkHerreria=100
@@ -30401,10 +30403,10 @@ Municiones=1
 Texto=Danno 11/13
 
 [OBJ1876]
-Name=Hunter Arch
+Name=Hunter Arch (Natale)
 texto=Danno 7/12
 Madera=2000
-GrhIndex=38789
+GrhIndex=17786
 ObjType=2
 MinHit=7
 MaxHit=12

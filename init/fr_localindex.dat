@@ -2350,6 +2350,8 @@ Msg9091=L'arme de la cible n'accepte pas cette famille de poison.
 Msg9092=L'arme de la cible est déjà empoisonnée.
 Msg9093=Vous avez enduit l'arme de poison.
 Msg9094=¬1 a enduit votre arme de poison.
+Msg9095=Ce personnage a été supprimé et ne peut plus être utilisé.
+Msg9096=La suppression de ce personnage a été annulée.
 
 [QUEST1]
 Nombre=Repos final
@@ -17892,30 +17894,30 @@ PielOsoPardo=0
 PielOsoPolar=0
 
 [OBJ36]
-Name=Potion d'agilité
+Name=Bonbon jaune
 texto=Augmentez votre agilité entre 2 et 4 points
-GrhIndex=28751
+GrhIndex=38409
 ObjType=11
 Valor=36
 
 [OBJ37]
-Name=Potion Maná
+Name=Bonbon bleu
 texto=Restaurer 5% de votre mana
-GrhIndex=28754
+GrhIndex=38410
 ObjType=11
 Valor=20
 
 [OBJ38]
-Name=Potion de vie
+Name=Bonbon rouge
 texto=Restaurer 27 points de vie
-GrhIndex=28748
+GrhIndex=38407
 ObjType=11
 Valor=24
 
 [OBJ39]
-Name=Force Potion
+Name=Bonbon vert
 texto=Augmentez votre force entre 2 et 5 points
-GrhIndex=28752
+GrhIndex=38406
 ObjType=11
 Valor=32
 
@@ -18631,9 +18633,9 @@ ObjType=11
 Valor=1500
 
 [OBJ126]
-Name=Épée argentée
+Name=Épée argentée (Noël)
 Texto=Dommages 13/19
-GrhIndex=713
+GrhIndex=18438
 ObjType=2
 Valor=19200
 SkHerreria=100
@@ -20162,9 +20164,9 @@ MINARMORPENETRATIONFLAT=5
 EXTRACRITANDSTABCHANCE=5
 
 [OBJ367]
-Name=Poignard +4
+Name=Poignard +4 (Noël)
 Texto=Dégâts 4/7
-GrhIndex=8493
+GrhIndex=18439
 ObjType=2
 Valor=18000
 SkHerreria=93
@@ -20378,9 +20380,9 @@ LingH=90
 SkHerreria=73
 
 [OBJ400]
-Name=Falcate
+Name=Falcate (Noël)
 Texto=Dommages 12/16
-GrhIndex=1207
+GrhIndex=17788
 ObjType=2
 Valor=16800
 SkHerreria=100
@@ -26789,9 +26791,9 @@ Valor=10
 Texto=Uniforme Imperial de Trabajador de 1ª Jerarquía (Bajos)
 
 [OBJ1246]
-Name=Axe de guerre deux bords
+Name=Axe de guerre deux bords (Noël)
 Texto=Dommages 11/17
-GrhIndex=44091
+GrhIndex=17956
 ObjType=2
 Valor=13200
 SkHerreria=93
@@ -29692,10 +29694,10 @@ Valor=1000
 Texto=Daga
 
 [OBJ1788]
-Name=Personnel Intégré
+Name=Personnel Intégré (Noël)
 texto=Augmentez vos dégâts magiques de 9%
 Madera=1000
-GrhIndex=35819
+GrhIndex=18436
 ObjType=2
 MinHit=1
 MaxHit=1
@@ -29878,9 +29880,9 @@ MaxHit=15
 MinHit=11
 
 [OBJ1821]
-Name=Feuille de Jade
+Name=Feuille de Jade (Noël)
 Texto=Deux mains, cela ne vous permet pas d'utiliser un bouclier. Dommages 12/18
-GrhIndex=8491
+GrhIndex=18433
 ObjType=2
 Valor=13500
 SkHerreria=85
@@ -29911,9 +29913,9 @@ Valor=1000
 Texto=Gran nigromante de la Legión Oscura.
 
 [OBJ1825]
-Name=Poing en Mithril
+Name=Poing en Mithril (Noël)
 Texto=Dommages 10/12
-GrhIndex=86202
+GrhIndex=18434
 ObjType=2
 Valor=18000
 SkHerreria=100
@@ -30401,10 +30403,10 @@ Municiones=1
 Texto=Dommages 11/13
 
 [OBJ1876]
-Name=Arche de chasseur
+Name=Arche de chasseur (Noël)
 texto=Dommages 7/12
 Madera=2000
-GrhIndex=38789
+GrhIndex=17786
 ObjType=2
 MinHit=7
 MaxHit=12
