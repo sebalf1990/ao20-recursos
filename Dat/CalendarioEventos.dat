@@ -43,7 +43,7 @@ MaxLevel=24
 MinPlayers=2
 MaxPlayers=20
 InscriptionFee=500
-MinOnline=4
+MinOnline=2
 Description=Cacería nivel 1 a 24
 
 [VARIANTE_DM_MEDIOS]
