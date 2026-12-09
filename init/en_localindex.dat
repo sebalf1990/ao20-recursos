@@ -10179,7 +10179,7 @@ Body=6239
 Head=0
 NpcType=0
 Comercia=1
-NROITEMS=28
+NROITEMS=27
 Obj1=2763-100
 Obj2=2764-100
 Obj3=2766-100
@@ -63506,13 +63506,6 @@ GrhIndex=969
 ObjType=21
 Valor=0
 Texto=Amuleto de prueba: suma 25% al daño magico.
-
-[OBJ9238]
-Name=Dardo Mágico
-GrhIndex=609
-Valor=0
-Objtype=351
-Texto=Hechizo de daño básico (14 a 18)
 
 [NPC9000]
 Name=Master Carpenter and Woodcutter <Carpentry and Woodcutting>

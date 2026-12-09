@@ -84790,20 +84790,3 @@ Valor=0
 MinELV=1
 MagicDamageBonus=25
 Texto=Amuleto de prueba: suma 25% al daño magico.
-
-[OBJ9238]
-Name=Dardo Mágico
-GrhIndex=609
-Valor=0
-Crucial=1 'Solo dejar en 1 si el ítem lo vende un comerciante, sino se bugea
-HechizoIndex=1
-CP1=ASESINO
-CP2=BANDIDO
-CP3=CAZADOR
-CP4=GUERRERO
-CP5=LADRON
-CP6=PALADIN
-CP7=PIRATA
-CP8=TRABAJADOR
-Objtype=351
-Texto=Hechizo de daño básico (14 a 18)
