@@ -3871,7 +3871,7 @@ Nombre=The Heart of the Underworld
 Desc=The Underworld has opened its gates once again, although only for a few hours. Deep within its depths dwell creatures that carry a powerful essence of fire, and ancient tales claim that they are all connected to an elemental source known as the Heart of the Underworld. Venture into its domains and defeat Flamoras, Astaroths, Pyrrions, Phyrus, Gran Blazes, Fire Mantises, and Baels. Perhaps by defeating enough of these creatures, we can weaken the force that keeps the heart of this place burning.
 DescFinal=The creatures of fire have fallen, and for a brief moment, the flames of the Underworld seem to have weakened. Their fiery essence has dissipated throughout the depths, as if something far more ancient were losing its strength. We do not know where the Heart of the Underworld lies or what will happen when it regains its power. But you have managed to disturb the balance of the depths and survived one of the most dangerous places on the continent. For completing your mission, take your reward.
 Repetible=1
-RequiredLevel=36
+RequiredLevel=35
 DescAudio=1019
 DescFinalAudio=1020
 

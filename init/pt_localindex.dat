@@ -3894,7 +3894,7 @@ Nombre=O Coração do Submundo
 Desc=O Submundo abriu seus portões novamente, embora apenas por algumas horas. Em suas profundezas habitam criaturas que carregam uma poderosa essência de fogo, e antigas histórias afirmam que todas estão ligadas a uma fonte elemental conhecida como o Coração do Submundo. Mergulhe em seus domínios e derrote Flamoras, Astaroths, Pyrrions, Phyrus, Gran Blazes, Mantídeos de Fogo e Baels. Talvez, ao derrotar criaturas suficientes, possamos enfraquecer a força que mantém o coração deste lugar aceso.
 DescFinal=As criaturas de fogo caíram e, por um breve instante, as chamas do Submundo parecem ter enfraquecido. Sua essência ardente se dissipou pelas profundezas, como se algo muito mais antigo estivesse perdendo sua força. Não sabemos onde está o Coração do Submundo nem o que acontecerá quando ele recuperar seu poder. Mas você conseguiu alterar o equilíbrio das profundezas e sobreviveu a um dos lugares mais perigosos do continente. Por ter cumprido sua missão, fique com sua recompensa.
 Repetible=1
-RequiredLevel=36
+RequiredLevel=35
 DescAudio=1019
 DescFinalAudio=1020
 

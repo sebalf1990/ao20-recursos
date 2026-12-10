@@ -1,10 +1,15 @@
-'' Upper 23 = 23.59hs / 11.59 pm
-'' Lower 0 = 0.01hs / 0.01 am
+'' Ciclo aleatorio (toggle underworld en 1), todo en minutos:
+'' abierto entre OpenMinMinutes y OpenMaxMinutes, cerrado entre ClosedMinMinutes y ClosedMaxMinutes.
+'' CloseWarningMinutes < OpenMinMinutes y OpenWarningMinutes < ClosedMinMinutes, o el modulo se deshabilita.
 
 [INIT]
 UnderworldMapPool=4
-UnderworldUpperLimitOfTime=5
-UnderworldLowerLimitOfTime=6
+OpenMinMinutes=360
+OpenMaxMinutes=720
+ClosedMinMinutes=30
+ClosedMaxMinutes=240
+CloseWarningMinutes=15
+OpenWarningMinutes=10
 
 [Portal1]
 SourceMap=288
