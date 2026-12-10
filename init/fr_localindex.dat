@@ -3894,7 +3894,7 @@ Nombre=Le Cœur des Enfers
 Desc=Les Enfers ont de nouveau ouvert leurs portes, mais seulement pour quelques heures. Dans leurs profondeurs vivent des créatures qui portent une puissante essence de feu, et les anciens récits affirment qu'elles sont toutes liées à une source élémentaire connue sous le nom de Cœur des Enfers. Plongez dans leurs domaines et vainquez les Flamoras, Astaroths, Pyrrions, Phyrus, Gran Blazes, Mantes de Feu et Baels. Peut-être qu'en vainquant suffisamment de créatures, nous pourrons affaiblir la force qui maintient le cœur de cet endroit enflammé.
 DescFinal=Les créatures de feu sont tombées et, pendant un bref instant, les flammes des Enfers semblent s'être affaiblies. Leur essence ardente s'est dissipée dans les profondeurs, comme si quelque chose de bien plus ancien perdait sa force. Nous ignorons où se trouve le Cœur des Enfers et ce qui se produira lorsqu'il retrouvera toute sa puissance. Mais vous avez réussi à perturber l'équilibre des profondeurs et à survivre à l'un des endroits les plus dangereux du continent. Pour avoir accompli votre mission, prenez votre récompense.
 Repetible=1
-RequiredLevel=36
+RequiredLevel=35
 DescAudio=1019
 DescFinalAudio=1020
 

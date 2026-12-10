@@ -1580,7 +1580,7 @@ Nombre=El Corazón del Inframundo
 Desc=El Inframundo ha vuelto a abrir sus puertas, aunque solo durante unas pocas horas. En sus profundidades habitan criaturas que portan una poderosa esencia de fuego, y los antiguos relatos aseguran que todas están vinculadas a una fuente elemental conocida como el Corazón del Inframundo. Adéntrate en sus dominios y acaba con Flamoras, Astaroths, Pyrrions, Phyrus, Gran Blazes, Mantis de Fuego y Baels. Tal vez al derrotar a suficientes criaturas logremos debilitar la fuerza que mantiene encendido el corazón de este lugar.
 DescFinal=Las criaturas de fuego han caído y, durante un instante, las llamas del Inframundo parecen haberse debilitado. Su esencia ardiente se ha disipado por las profundidades, como si algo mucho más antiguo estuviera perdiendo su fuerza. No sabemos dónde se encuentra el Corazón del Inframundo ni qué ocurrirá cuando vuelva a recuperar su poder. Pero has logrado alterar el equilibrio de las profundidades y sobrevivido a uno de los lugares más peligrosos del continente. Por haber cumplido con tu misión, toma tu recompensa.
 Repetible=1
-RequiredLevel=36
+RequiredLevel=35
 DescAudio=1019
 DescFinalAudio=1020
 

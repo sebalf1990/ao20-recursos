@@ -3894,7 +3894,7 @@ Nombre=Il Cuore degli Inferi
 Desc=Gli Inferi hanno aperto nuovamente i loro cancelli, anche se solo per poche ore. Nelle loro profondità vivono creature che portano una potente essenza di fuoco, e gli antichi racconti affermano che siano tutte collegate a una fonte elementale conosciuta come il Cuore degli Inferi. Addentrati nei loro domini e sconfiggi Flamora, Astaroth, Pyrrion, Phyrus, Gran Blaze, Mantidi di Fuoco e Bael. Forse, sconfiggendo abbastanza creature, potremo indebolire la forza che mantiene acceso il cuore di questo luogo.
 DescFinal=Le creature di fuoco sono cadute e, per un breve istante, le fiamme degli Inferi sembrano essersi indebolite. La loro essenza ardente si è dispersa nelle profondità, come se qualcosa di molto più antico stesse perdendo la propria forza. Non sappiamo dove si trovi il Cuore degli Inferi né cosa accadrà quando riacquisterà il suo potere. Ma sei riuscito ad alterare l'equilibrio delle profondità e a sopravvivere a uno dei luoghi più pericolosi del continente. Per aver completato la tua missione, prendi la tua ricompensa.
 Repetible=1
-RequiredLevel=36
+RequiredLevel=35
 DescAudio=1019
 DescFinalAudio=1020
 
