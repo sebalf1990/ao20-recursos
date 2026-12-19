@@ -515,7 +515,7 @@ en_name=Gold coins
 [OBJ13]
 Name=Cartel
 Info=Herrería
-GrhIndex=95000
+GrhIndex=151594
 VGrande=32615
 ObjType=8
 Texto=Armas y armaduras de excelente calidad, forjadas con los metales más preciados de estas tierras. Todo esto puede ser tuyo por un módico precio.
@@ -4211,7 +4211,7 @@ en_Name=Old Banderbill Grand Council Key
 [OBJ315]
 Name=Cartel
 Info=Muelles
-GrhIndex=95002
+GrhIndex=151595
 VGrande=32615
 ObjType=8
 Texto=¡Bienvenido viajero! Sea cauteloso, no querrá que alguno de los resquebrajadizos tablones le jueguen una mala pasada antes de partir.
@@ -10601,7 +10601,7 @@ it_Name=Carta Conrad
 [OBJ860]
 Name=Cartel
 Info=Dungeon Zero
-GrhIndex=95003
+GrhIndex=151596
 VGrande=32615
 ObjType=8
 Texto=Has navegado días y noches para llegar aquí. ¡No te detengas mucho tiempo leyendo este cartel, la isla es habitada por grandes dragones, y en el interior de esta caverna se esconden criaturas infernales! ¡Desenvaina tu espada antes de ingresar!
@@ -11652,7 +11652,7 @@ en_Name=Blue Leather Armor
 Name=Escudo de Plata
 Anim=74
 NumRopaje=2
-GrhIndex=95021
+GrhIndex=151614
 ObjType=16
 Subtipo=2
 MAXDEF=2
@@ -17422,7 +17422,7 @@ UseOnSafeAreaOnly=1
 
 [OBJ1597]
 Name=Runa para Daga Rusa
-GrhIndex=95004
+GrhIndex=151597
 Subtipo=1
 Objtype=50
 TipoRuna=2
@@ -18187,7 +18187,7 @@ Name=Adarga Natural (Cazador)
 Anim=44
 MinELV=1
 NumRopaje=2
-GrhIndex=95022
+GrhIndex=151615
 ObjType=16
 MAXDEF=2
 MINDEF=2
