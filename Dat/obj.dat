@@ -449,6 +449,30 @@ en_name=Tree
 
 '**************************** PUERTAS ****************************
 
+[OBJ7]
+Name=Nueva puerta Nro 1 abierta
+GrhIndex=9099
+ObjType=6
+Agarrable=1
+Llave=0
+Cerrada=0
+IndexAbierta=7
+IndexCerrada=8
+IndexCerradaLlave=16
+Texto=Nueva puerta Nro 1 abierta
+
+[OBJ8]
+Name=Nueva puerta Nro 1 cerrada
+GrhIndex=9100
+ObjType=6
+Agarrable=1
+Llave=0
+Cerrada=1
+IndexAbierta=7
+IndexCerrada=8
+IndexCerradaLlave=16
+Texto=Nueva puerta Nro 1
+
 [OBJ9]
 Name=Horquilla
 GrhIndex=508
@@ -557,6 +581,25 @@ apuñala=1
 Texto=Daño 1/2
 en_Name=Dagger
 WeaponType=2
+
+[OBJ16]
+Name=Nueva puerta Nro 1 cerrada con llave
+GrhIndex=9100
+ObjType=6
+Agarrable=1
+Llave=1
+Cerrada=1
+IndexAbierta=7
+IndexCerrada=8
+IndexCerradaLlave=16
+Texto=Nueva puerta Nro 1
+
+[OBJ17]
+Name=Llave casa Patreon Nueva puerta Nro 1
+GrhIndex=509
+ObjType=9
+Valor=0
+Texto=Con esta llave podrás abrir tu Casa Patreon.
 
 [OBJ18] 'AUTO desde sp_localindex.dat (audit_visual_refs --create-stubs)
 Name=Árbol
@@ -2897,7 +2940,7 @@ FR_texto=Guérit le poison utilisateur qui le consomme.
 FR_Name=Antidote
 PT_texto=Cura o veneno do usuário que o consome.
 PT_Name=Antídoto
-GrhIndex=28750
+GrhIndex=100846
 ObjType=11
 TipoPocion=5
 Valor=30
@@ -2956,6 +2999,135 @@ en_Name=Carta Capitán Nazarull Drachenfels
 pt_Name=Carta Capitán Nazarull Drachenfels
 fr_Name=Carta Capitán Nazarull Drachenfels
 it_Name=Carta Capitán Nazarull Drachenfels
+
+[OBJ171]
+Name=Nueva puerta Nro 1 abierta
+GrhIndex=9109
+ObjType=6
+Agarrable=1
+Llave=0
+Cerrada=0
+IndexAbierta=171
+IndexCerrada=172
+IndexCerradaLlave=173
+Texto=Nueva puerta Nro 1 abierta
+
+[OBJ172]
+Name=Nueva puerta Nro 1 cerrada
+GrhIndex=9110
+ObjType=6
+Agarrable=1
+Llave=0
+Cerrada=1
+IndexAbierta=171
+IndexCerrada=172
+IndexCerradaLlave=173
+Texto=Nueva puerta Nro 1
+
+[OBJ173]
+Name=Nueva puerta Nro 1 cerrada con llave
+GrhIndex=9110
+ObjType=6
+Agarrable=1
+Llave=1
+Cerrada=1
+IndexAbierta=171
+IndexCerrada=172
+IndexCerradaLlave=173
+Texto=Nueva puerta Nro 1
+
+[OBJ175]
+Name=Llave casa Patreon Nueva puerta Nro 1
+GrhIndex=509
+ObjType=9
+Valor=0
+Texto=Con esta llave podrás abrir tu Casa Patreon.
+
+[OBJ176]
+Name=Nueva puerta Nro 1 abierta
+GrhIndex=9132
+ObjType=6
+Agarrable=1
+Llave=0
+Cerrada=0
+IndexAbierta=176
+IndexCerrada=177
+IndexCerradaLlave=179
+Texto=Nueva puerta Nro 1 abierta
+
+[OBJ177]
+Name=Nueva puerta Nro 1 cerrada
+GrhIndex=9133
+ObjType=6
+Agarrable=1
+Llave=0
+Cerrada=1
+IndexAbierta=176
+IndexCerrada=177
+IndexCerradaLlave=179
+Texto=Nueva puerta Nro 1
+
+[OBJ179]
+Name=Nueva puerta Nro 1 cerrada con llave
+GrhIndex=9133
+ObjType=6
+Agarrable=1
+Llave=1
+Cerrada=1
+IndexAbierta=176
+IndexCerrada=177
+IndexCerradaLlave=179
+Texto=Nueva puerta Nro 1
+
+[OBJ180]
+Name=Llave casa Patreon Nueva puerta Nro 1
+GrhIndex=509
+ObjType=9
+Valor=0
+Texto=Con esta llave podrás abrir tu Casa Patreon.
+
+[OBJ181]
+Name=Nueva puerta Nro 1 abierta
+GrhIndex=12342
+ObjType=6
+Agarrable=1
+Llave=0
+Cerrada=0
+IndexAbierta=181
+IndexCerrada=184
+IndexCerradaLlave=185
+Texto=Nueva puerta Nro 1 abierta
+
+[OBJ184]
+Name=Nueva puerta Nro 1 cerrada
+GrhIndex=12343
+ObjType=6
+Agarrable=1
+Llave=0
+Cerrada=1
+IndexAbierta=181
+IndexCerrada=184
+IndexCerradaLlave=185
+Texto=Nueva puerta Nro 1
+
+[OBJ185]
+Name=Nueva puerta Nro 1 cerrada con llave
+GrhIndex=12343
+ObjType=6
+Agarrable=1
+Llave=1
+Cerrada=1
+IndexAbierta=181
+IndexCerrada=184
+IndexCerradaLlave=185
+Texto=Nueva puerta Nro 1
+
+[OBJ186]
+Name=Llave casa Patreon Nueva puerta Nro 1
+GrhIndex=509
+ObjType=9
+Valor=0
+Texto=Con esta llave podrás abrir tu Casa Patreon.
 
 [OBJ187]
 CP1=GUERRERO
@@ -3349,7 +3521,7 @@ SND1=453
 CreaFX=102
 
 [OBJ208]
-GrhIndex=49196
+GrhIndex=28721
 Name=Poción de Maná (I)
 ObjType=11
 Texto=Restaura un 4% de tu maná
@@ -3360,7 +3532,7 @@ Porcentaje=4
 TipoPocion=4
 
 [OBJ209]
-GrhIndex=49195
+GrhIndex=28722
 Name=Poción de Vida (I)
 ObjType=11
 Texto=Restaura 20 puntos de vida
@@ -3372,7 +3544,7 @@ MinModificador=20
 TipoPocion=3
 
 [OBJ210]
-GrhIndex=49198
+GrhIndex=100851
 Name=Poción de Agilidad (I)
 ObjType=11
 Texto=Aumenta tu agilidad entre 2 y 3 puntos
@@ -3385,7 +3557,7 @@ MinModificador=2
 TipoPocion=1
 
 [OBJ211]
-GrhIndex=49197
+GrhIndex=28723
 Name=Poción de Fuerza (I)
 ObjType=11
 Texto=Aumenta tu fuerza entre 2 y 4 puntos
@@ -3398,7 +3570,7 @@ MinModificador=2
 TipoPocion=2
 
 [OBJ212]
-GrhIndex=49194
+GrhIndex=100852
 Name=Antídoto (I)
 IT_texto=Guarisce il veleno dell'utente che lo consuma.
 IT_Name=Antidoto (P)
@@ -3438,6 +3610,49 @@ en_Name=Carta Capitán Alsetarip
 pt_Name=Carta Capitán Alsetarip
 fr_Name=Carta Capitán Alsetarip
 it_Name=Carta Capitán Alsetarip
+
+[OBJ215]
+Name=Nueva puerta Nro 1 abierta
+GrhIndex=12344
+ObjType=6
+Agarrable=1
+Llave=0
+Cerrada=0
+IndexAbierta=215
+IndexCerrada=216
+IndexCerradaLlave=217
+Texto=Nueva puerta Nro 1 abierta
+
+[OBJ216]
+Name=Nueva puerta Nro 1 cerrada
+GrhIndex=12345
+ObjType=6
+Agarrable=1
+Llave=0
+Cerrada=1
+IndexAbierta=215
+IndexCerrada=216
+IndexCerradaLlave=217
+Texto=Nueva puerta Nro 1
+
+[OBJ217]
+Name=Nueva puerta Nro 1 cerrada con llave
+GrhIndex=12345
+ObjType=6
+Agarrable=1
+Llave=1
+Cerrada=1
+IndexAbierta=215
+IndexCerrada=216
+IndexCerradaLlave=217
+Texto=Nueva puerta Nro 1
+
+[OBJ218]
+Name=Llave casa Patreon Nueva puerta Nro 1
+GrhIndex=509
+ObjType=9
+Valor=0
+Texto=Con esta llave podrás abrir tu Casa Patreon.
 
 [OBJ225]
 GrhIndex=8497
@@ -10997,7 +11212,7 @@ en_Name=Yellow Potion (Alchemy)
 
 [OBJ890]
 Name=Antidoto (Alquimia)
-GrhIndex=28726
+GrhIndex=28750
 ObjType=11
 TipoPocion=5
 Valor=39
@@ -12378,6 +12593,294 @@ en_name=Double header
 texto=Cambia tu apariencia con esta mascara
 en_texto=Change your appearance with this mask
 
+[OBJ1052]
+Name=Umbro <Montura de Caballo Oscuro>
+Texto=Te permite montar a Umbro
+GrhIndex=87236
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5190
+RazaBajos=5188
+Velocidad=1
+
+[OBJ1053]
+Name=Alabastro <Montura de Caballo Pretoriano>
+Texto=Te permite montar a Alabastro
+GrhIndex=24642
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5193
+RazaBajos=5195
+Velocidad=1
+
+[OBJ1054]
+Name=Putre <Montura de Caballo Zombie>
+Texto=Te permite montar a Putre
+GrhIndex=87235
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5189
+RazaBajos=5187
+Velocidad=1
+
+[OBJ1055]
+Name=Abis <Montura de Caballo Púrpura>
+Texto=Te permite montar a Abis
+GrhIndex=24663
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5194
+RazaBajos=5196
+Velocidad=1
+
+[OBJ1056]
+Name=Valquiria <Montura de Caballo Dorado>
+Texto=Te permite montar a Valquiria
+GrhIndex=87241
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5197
+RazaBajos=5201
+Velocidad=1
+
+[OBJ1057]
+Name=Prisma <Montura de Caballo de Arcoíris>
+Texto=Te permite montar a Prisma
+GrhIndex=87242
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5198
+RazaBajos=5202
+Velocidad=1
+
+[OBJ1058]
+Name=Ethereo <Montura de Caballo de Fuego Fatuo>
+Texto=Te permite montar a Ethereo
+GrhIndex=87243
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5199
+RazaBajos=5203
+Velocidad=1
+
+[OBJ1059]
+Name=Grivon <Montura de Caballo Gris>
+Texto=Te permite montar a Grivon
+GrhIndex=87244
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5200
+RazaBajos=5204
+Velocidad=1
+
+[OBJ1060]
+Name=Turion <Montura de Caballo Claro con Gemas>
+Texto=Te permite montar a Turion
+GrhIndex=24666
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5223
+RazaBajos=5205
+Velocidad=1
+
+[OBJ1061]
+Name=Dravok <Montura de Caballo Oscuro>
+Texto=Te permite montar a Dravok
+GrhIndex=24667
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5224
+RazaBajos=5206
+Velocidad=1
+
+[OBJ1062]
+Name=Verdan <Montura de Caballo Rúnico Verde>
+Texto=Te permite montar a Verdan
+GrhIndex=24668
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5537
+RazaBajos=5207
+Velocidad=1
+
+[OBJ1063]
+Name=Noctar <Montura de Caballo Oscuro Verde>
+Texto=Te permite montar a Noctar
+GrhIndex=24687
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5538
+RazaBajos=5209
+Velocidad=1
+
+[OBJ1064]
+Name=Glacir <Montura de Caballo de Hielo>
+Texto=Te permite montar a Glacir
+GrhIndex=601
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5210
+RazaBajos=5210
+Velocidad=1
+
+[OBJ1065]
+Name=Aurvak <Montura de Caballo Negro y Dorado>
+Texto=Te permite montar a Aurvak
+GrhIndex=24689
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5301
+RazaBajos=5211
+Velocidad=1
+
+[OBJ1066]
+Name=Aurelis <Montura de Unicornio Dorado>
+Texto=Te permite montar a Aurelis
+GrhIndex=24690
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5302
+RazaBajos=5212
+Velocidad=1
+
+[OBJ1067]
+Name=Grymor <Montura de Caballo Dorado Pétreo>
+Texto=Te permite montar a Grymor
+GrhIndex=24691
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5539
+RazaBajos=5213
+Velocidad=1
+
+[OBJ1068]
+Name=Lyvorn <Montura de Unicornio Azul>
+Texto=Te permite montar a Lyvorn
+GrhIndex=24692
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5540
+RazaBajos=5214
+Velocidad=1
+
+[OBJ1069]
+Name=Neythar <Montura de Caballo Escamoso>
+Texto=Te permite montar a Neythar
+GrhIndex=24693
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5541
+RazaBajos=5215
+Velocidad=1
+
+[OBJ1070]
+Name=Crymor <Montura de Caballo de Hielo>
+Texto=Te permite montar a Crymor
+GrhIndex=581
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5546
+RazaBajos=5535
+Velocidad=1
+
+[OBJ1071]
+Name=Galeón Fantasmal
+Texto=Requiere 70 puntos en Navegar
+GrhIndex=4547
+ObjType=31
+Subtipo=1
+Valor=0
+Crucial=0
+Intirable=1
+NoTradeableToNPC=1
+MinSkill=70
+NumRopaje=4596
+Velocidad=1
+en_Name=Galleon Fantasmal
+pt_Name=Galeon Fantasmal
+fr_Name=Galeon Fantasmal
+it_Name=Galeon Fantasmal
+en_Texto=Requires 70 points in Sail
+pt_Texto=Requer 70 pontos na navegação
+fr_Texto=Nécessite 70 points dans la navigation
+it_Texto=Richiede 70 punti nella navigazione
+
 [OBJ1078]
 Name=Almófar
 Anim=10
@@ -13300,6 +13803,28 @@ fr_Name=L'eil d'Eyewarden
 fr_texto=L'eil conserve un froid contre nature.
 it_Name=Occhio di Eyewarden
 it_texto=L'occhio conserva un freddo innaturale.
+
+[OBJ1234]
+Name=Bonne <Montura de Caballo Esquelético>
+Texto=Te permite montar a Bonne
+GrhIndex=24665
+ObjType=44
+Valor=15000
+NFT=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=5536
+RazaBajos=5536
+Velocidad=1
+en_Name=Bonne <Skeletal Horse Mount>
+pt_Name=Bonne <Montaria de Cavalo Esquelético>
+fr_Name=Bonne <Monture de Cheval Squelettique>
+it_Name=Bonne <Cavalcatura di Cavallo Scheletrico>
+en_Texto=Allows you to ride Bonne
+pt_Texto=Permite-lhe montar em Bonne
+fr_Texto=Vous permet de monter Bonne
+it_Texto=Ti permette di cavalcare Bonne
 
 [OBJ1236]
 Name=Sombrero Negro de Mago
@@ -26864,6 +27389,25 @@ FR_texto=Dommages 8/11
 IT_Name=Nocca Prismatica
 IT_texto=Danno 8/11
 
+[OBJ2619]
+Name=Yacimiento de Carbón
+Info=Yacimiento de Carbón
+GrhIndex=16886
+ObjType=22
+Agarrable=1
+MineralIndex=3391
+Texto=Yacimiento de Carbón
+VidaUtil=1250
+TiempoRegenerar=1900
+en_Name=Coal deposit
+pt_Name=Coalfield
+fr_Name=Champ de charbon
+it_Name=Campo di carbone
+en_Texto=Coalfield
+pt_Texto=Coalfield
+fr_Texto=Champ de charbon
+it_Texto=Campo di carbone
+
 [OBJ2634]
 GrhIndex=55401
 Name=Corazón del Leviatán
@@ -33949,7 +34493,7 @@ ExtraStr=Palanca cerrada con llave Ducto
 [OBJ3075] 'Realineado a oficial 2026-06-08 (punto ciego repo==nuestro)
 Name=Frasco de Alquimista
 Texto=Necesario para crear pociones a través de la Alquimia
-GrhIndex=28704
+GrhIndex=28747
 ObjType=29
 Valor=8
 Crucial=1
@@ -52495,7 +53039,7 @@ FR_texto=Guérir le poison
 FR_Name=Potion violette (P)
 PT_texto=Cura o veneno
 PT_Name=Poção Violet (P)
-GrhIndex=49194
+GrhIndex=100850
 ObjType=11
 TipoPocion=5
 Valor=2
@@ -52516,7 +53060,7 @@ FR_texto=Restaurer 15 points de santé
 FR_Name=Potion de vie (P)
 PT_texto=Restaurar 15 pontos de saúde
 PT_Name=Poção de vida (P)
-GrhIndex=49195
+GrhIndex=28732
 ObjType=11
 SND1=135
 Crucial=1
@@ -52539,7 +53083,7 @@ FR_texto=Restaurer 3% de votre mana
 FR_Name=Potion Maná (P)
 PT_texto=Restaure 3% da sua mana
 PT_Name=Maná Poção (P)
-GrhIndex=49196
+GrhIndex=28731
 ObjType=11
 TipoPocion=4
 Porcentaje=3
@@ -52561,7 +53105,7 @@ FR_texto=Augmentez temporairement votre agilité
 FR_Name=Agility Potion (P)
 PT_texto=Aumente temporariamente sua agilidade
 PT_Name=Poção de agilidade (P)
-GrhIndex=49198
+GrhIndex=100849
 ObjType=11
 TipoPocion=1
 SND1=135
@@ -52585,7 +53129,7 @@ FR_texto=Augmentez temporairement votre force
 FR_Name=Force Potion (P)
 PT_texto=Aumente temporariamente sua força
 PT_Name=Poção de força (P)
-GrhIndex=49197
+GrhIndex=28733
 ObjType=11
 TipoPocion=2
 MaxModificador=3
@@ -63176,6 +63720,152 @@ pt_Name=Carta Chasdo
 fr_Name=Carta Chasdo
 it_Name=Carta Chasdo
 
+[OBJ6751]
+Name=Montura de Cangrejo Gigante
+Texto=Montura exclusiva del Evento
+GrhIndex=8965
+ObjType=44
+Valor=0
+MinELV=1
+Intirable=1
+NoSeCae=1
+NoTradeableToNPC=1
+RazaAltos=907
+RazaBajos=907
+Velocidad=1
+en_Name=Cangrejo gigante
+pt_Name=Cangrejo gigante
+fr_Name=Cangrejo gigante
+it_Name=Cangrejo gigante
+en_Texto=Exclusive Event Mount
+pt_Texto=Montagem de Evento Exclusiva
+fr_Texto=Monture d'événement exclusive
+it_Texto=Cavalcatura evento esclusiva
+
+[OBJ6755]
+Name=Poción de Vida Superior (Alquimia)
+Texto=Restaura 50 puntos de vida. Solo puede obtenerse mediante Alquimia o encargos.
+GrhIndex=28722
+ObjType=11
+Valor=50
+Hechizo=285
+TipoPocion=3
+MaxModificador=50
+MinModificador=50
+SkPociones=50
+FlorRoja=2
+FrascoAlq=1
+Mortero=1
+SND1=135
+Subastable=0
+Crafteable=1
+Materiales=4997-3075-4316-4316
+TipoCrafteo=2
+ProbCrafteo=72
+CostoCrafteo=0
+en_Name=Superior Life Potion (Alchemy)
+pt_Name=Poção de Vida Superior (Alquimia)
+fr_Name=Potion de Vie Supérieure (Alchimie)
+it_Name=Pozione di Vita Superiore (Alchimia)
+en_Texto=Restores 50 health points. Only obtainable through Alchemy or commissions.
+pt_Texto=Restaura 50 pontos de vida. Obtida apenas por Alquimia ou encomendas.
+fr_Texto=Restaure 50 points de vie. Disponible uniquement par Alchimie ou commande.
+it_Texto=Ripristina 50 punti vita. Disponibile solo tramite Alchimia o incarichi.
+
+[OBJ6756]
+Name=Poción de Maná Superior (Alquimia)
+Texto=Restaura un 7% de tu maná. Solo puede obtenerse mediante Alquimia o encargos.
+GrhIndex=28721
+ObjType=11
+Valor=0
+Hechizo=286
+TipoPocion=4
+Porcentaje=7
+SkPociones=60
+FlorOceano=2
+FrascoAlq=1
+Mortero=1
+SND1=135
+Subastable=0
+NoTradeableToNPC=1
+Crafteable=1
+Materiales=4997-3075-4315-4315
+TipoCrafteo=2
+ProbCrafteo=72
+CostoCrafteo=0
+en_Name=Superior Mana Potion (Alchemy)
+pt_Name=Poção de Maná Superior (Alquimia)
+fr_Name=Potion de Mana Supérieure (Alchimie)
+it_Name=Pozione di Mana Superiore (Alchimia)
+en_Texto=Restores 7% of your mana. Only obtainable through Alchemy or commissions.
+pt_Texto=Restaura 7% da sua mana. Obtida apenas por Alquimia ou encomendas.
+fr_Texto=Restaure 7% de votre mana. Disponible uniquement par Alchimie ou commande.
+it_Texto=Ripristina il 7% del mana. Disponibile solo tramite Alchimia o incarichi.
+
+[OBJ6757]
+Name=Poción de Agilidad Superior (Alquimia)
+Texto=Aumenta tu agilidad entre 4 y 7 puntos durante 110 segundos.
+GrhIndex=28725
+ObjType=11
+Valor=0
+Hechizo=288
+TipoPocion=1
+MaxModificador=7
+MinModificador=4
+DuracionEfecto=110
+SkPociones=70
+ColaDeZorro=2
+FrascoAlq=1
+Mortero=1
+SND1=135
+Subastable=0
+NoTradeableToNPC=1
+Crafteable=1
+Materiales=4997-3075-4314-4314
+TipoCrafteo=2
+ProbCrafteo=72
+CostoCrafteo=0
+en_Name=Superior Agility Potion (Alchemy)
+pt_Name=Poção de Agilidade Superior (Alquimia)
+fr_Name=Potion d'Agilité Supérieure (Alchimie)
+it_Name=Pozione di Agilità Superiore (Alchimia)
+en_Texto=Increases agility between 4 and 7 points for 110 seconds.
+pt_Texto=Aumenta a agilidade entre 4 e 7 pontos por 110 segundos.
+fr_Texto=Augmente l'agilité de 4 à 7 points pendant 110 secondes.
+it_Texto=Aumenta l'agilità da 4 a 7 punti per 110 secondi.
+
+[OBJ6758]
+Name=Poción de Fuerza Superior (Alquimia)
+Texto=Aumenta tu fuerza entre 4 y 7 puntos durante 110 segundos.
+GrhIndex=28723
+ObjType=11
+Valor=0
+Hechizo=287
+TipoPocion=2
+MaxModificador=7
+MinModificador=4
+DuracionEfecto=110
+SkPociones=80
+Tuna=2
+FrascoAlq=1
+Mortero=1
+SND1=135
+Subastable=0
+NoTradeableToNPC=1
+Crafteable=1
+Materiales=4997-3075-4312-4312
+TipoCrafteo=2
+ProbCrafteo=72
+CostoCrafteo=0
+en_Name=Superior Strength Potion (Alchemy)
+pt_Name=Poção de Força Superior (Alquimia)
+fr_Name=Potion de Force Supérieure (Alchimie)
+it_Name=Pozione di Forza Superiore (Alchimia)
+en_Texto=Increases strength between 4 and 7 points for 110 seconds.
+pt_Texto=Aumenta a força entre 4 e 7 pontos por 110 segundos.
+fr_Texto=Augmente la force de 4 à 7 points pendant 110 secondes.
+it_Texto=Aumenta la forza da 4 a 7 punti per 110 secondi.
+
 [OBJ9000]
 Name=Manual de Carpintería
 GrhIndex=49210
@@ -73537,7 +74227,7 @@ it_Texto=Articolo di consumo.
 [OBJ5996] 'Reconstruido de localindex oficial 2026-06-08 + wiki API oficial
 Name=Poción de Maná (Alquimia)
 Texto=Restaura un 5% de tu maná
-GrhIndex=28721
+GrhIndex=100844
 ObjType=11
 Valor=24
 Hechizo=286
@@ -73559,8 +74249,8 @@ IT_texto=Ripristina il 5% del tuo mana
 
 [OBJ5997] 'Reconstruido de localindex oficial 2026-06-08 + wiki API oficial
 Name=Poción de Vida (Alquimia)
-Texto=Restaura 27 puntos de Vida
-GrhIndex=28722
+Texto=Restaura 30 puntos de vida
+GrhIndex=100845
 ObjType=11
 Valor=30
 Hechizo=285
@@ -73568,23 +74258,23 @@ FLORROJA=1
 FRASCOALQ=1
 MORTERO=1
 SkPociones=0
-MaxModificador=27
-MinModificador=27
+MaxModificador=30
+MinModificador=30
 SND1=135
 TipoPocion=3
 en_Name=Life Potion (Alchemy)
-en_texto=Restore 27 Health points
+en_texto=Restores 30 health points
 PT_Name=Poção da vida (alquimia)
-PT_texto=Restaurar 27 pontos de vida
+PT_texto=Restaura 30 pontos de vida
 FR_Name=Potion de vie (alchimie)
-FR_texto=Restaurer 27 points de vie
+FR_texto=Restaure 30 points de vie
 IT_Name=Life Potion (Alchemy)
-IT_texto=Ripristina 27 punti di vita
+IT_texto=Ripristina 30 punti vita
 
 [OBJ5998] 'Reconstruido de localindex oficial 2026-06-08 + wiki API oficial
 Name=Poción de Agilidad (Alquimia)
 Texto=Aumenta tu agilidad entre 3 y 6 puntos
-GrhIndex=28725
+GrhIndex=28751
 ObjType=11
 Valor=48
 Hechizo=288
@@ -73609,7 +74299,7 @@ IT_texto=Aumenta la tua agilità tra 3 e 6 punti
 [OBJ5999] 'Reconstruido de localindex oficial 2026-06-08 + wiki API oficial
 Name=Poción de Fuerza (Alquimia)
 Texto=Aumenta tu fuerza entre 3 y 5 puntos
-GrhIndex=28723
+GrhIndex=28752
 ObjType=11
 Valor=42
 Hechizo=287

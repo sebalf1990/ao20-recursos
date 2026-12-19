@@ -2608,16 +2608,15 @@ it_DescFinal=Ottimo lavoro! Qui hai la tua ricetta, ora puoi creare anti -dot.
 
 [QUEST251]
 Nombre=Pociones de Vida
-Desc=Presta mucha atencion: para adquirir la habilidad de crear pociones de Vida, tendrás que completar la siguiente misión!
+Desc=Usa las Tijeras de Alquimia para recolectar 20 Flores Rojas y obtener la receta de Pociones de Vida.
 DescFinal=¡Estupendo trabajo! Aquí tienes tu Receta, ahora podrás crear Pociones de Vida.
 Repetible=0
 Trabajador=1
 RequiredProfession=22
 RequiredLevel=6
-RequiredNPCs=1
-RequiredNpc1=1392-50
+RequiredNPCs=0
 RequiredOBJs=1
-RequiredObj1=4931-1
+RequiredObj1=4316-20
 RequiredQuest=188
 RewardOBJs=1
 RewardObj1=4303-1
@@ -2625,16 +2624,16 @@ PosMap=561
 DescAudio=1563
 DescFinalAudio=1564
 en_Nombre=Life potions
-en_Desc=Pay close attention: to acquire the ability to create Life potions, you will have to complete the following mission!
+en_Desc=Use the Alchemy Scissors to gather 20 Red Flowers and obtain the Life Potion recipe.
 en_DescFinal=Great job, here is your recipe, now you can create Life Potions.
 pt_Nombre=Poções da vida
-pt_Desc=Preste muita atenção: para adquirir a capacidade de criar poções de vida, você terá que concluir a seguinte missão!
+pt_Desc=Use a Tesoura de Alquimia para coletar 20 Flores Vermelhas e obter a receita de Poções de Vida.
 pt_DescFinal=Ótimo trabalho! Aqui você tem sua receita, agora você pode criar poções de vida.
 fr_Nombre=Potions de vie
-fr_Desc=Faites beaucoup d'attention: pour acquérir la capacité de créer des potions de vie, vous devrez terminer la mission suivante!
+fr_Desc=Utilisez les Ciseaux d'Alchimie pour récolter 20 Fleurs Rouges et obtenir la recette des Potions de Vie.
 fr_DescFinal=Excellent travail! Ici, vous avez votre recette, maintenant vous pouvez créer des potions de vie.
 it_Nombre=Pozioni di vita
-it_Desc=Presta molta attenzione: per acquisire la possibilità di creare pozioni di vita, dovrai completare la seguente missione!
+it_Desc=Usa le Forbici da Alchimia per raccogliere 20 Fiori Rossi e ottenere la ricetta delle Pozioni di Vita.
 it_DescFinal=Ottimo lavoro! Qui hai la tua ricetta, ora puoi creare pozioni di vita.
 
 [QUEST252]
