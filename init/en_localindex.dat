@@ -3233,7 +3233,7 @@ DescFinalAudio=1544
 
 [QUEST251]
 Nombre=Life potions
-Desc=Pay close attention: to acquire the ability to create Life potions, you will have to complete the following mission!
+Desc=Use the Alchemy Scissors to gather 20 Red Flowers and obtain the Life Potion recipe.
 DescFinal=Great job, here is your recipe, now you can create Life Potions.
 Repetible=0
 RequiredLevel=6
@@ -4076,7 +4076,7 @@ Desc=Welcome! Are you about to travel? Here you will find the best potions.
 Body=6242
 Head=0
 Comercia=1
-NROITEMS=11
+NROITEMS=12
 Obj1=37-1000
 Obj2=38-1000
 Obj3=36-1000
@@ -4327,7 +4327,7 @@ Head=0
 BodyIdle=6126
 NpcType=0
 Comercia=1
-NROITEMS=15
+NROITEMS=16
 Obj1=37-1000
 Obj2=38-1000
 Obj3=36-1000
@@ -4344,7 +4344,7 @@ BodyIdle=6119
 Ataque1=6118
 NpcType=0
 Comercia=1
-NROITEMS=15
+NROITEMS=16
 Obj1=37-1000
 Obj2=38-1000
 Obj3=36-1000
@@ -4847,7 +4847,7 @@ Head=114
 NpcType=16
 
 [NPC267]
-Name=Nivor <Cabra de la Nieve>
+Name=Nivor
 Body=5018
 Head=0
 BodyIdle=5016
@@ -6412,12 +6412,13 @@ Body=4823
 Head=0
 BodyIdle=4822
 Ataque1=4821
-HP=9500
-MaxHIT=250
-MinHIT=150
-ORO=480
+HP=8800
+MaxHIT=235
+MinHIT=165
+ORO=180
 NpcType=0
-EXP=0
+EXP=11440
+Comercia=0
 
 [NPC599]
 Name=Shipwreck Box
@@ -7263,7 +7264,7 @@ Desc=With my potions, the Orc race will dominate this World!
 Body=6254
 NpcType=0
 Comercia=1
-NROITEMS=10
+NROITEMS=11
 Obj1=37-1000
 Obj2=38-1000
 Obj3=36-1000
@@ -7735,7 +7736,7 @@ Ataque1=5430
 HP=5000
 MaxHIT=120
 MinHIT=75
-EXP=5000
+EXP=6750
 ORO=0
 CollectibleCardIndex=232
 
@@ -8029,7 +8030,7 @@ Ataque1=5611
 HP=8000
 MaxHIT=195
 MinHIT=115
-EXP=5600
+EXP=10800
 ORO=0
 GiveEXPClan=2
 DropCount=2
@@ -8046,7 +8047,7 @@ Ataque1=5614
 HP=8000
 MaxHIT=215
 MinHIT=150
-EXP=12000
+EXP=10800
 ORO=0
 GiveEXPClan=4
 CollectibleCardIndex=240
@@ -8063,7 +8064,7 @@ Ataque1=5617
 HP=7000
 MaxHIT=210
 MinHIT=90
-EXP=9800
+EXP=9450
 ORO=0
 GiveEXPClan=3
 CollectibleCardIndex=234
@@ -8080,7 +8081,7 @@ Ataque1=5623
 HP=9000
 MaxHIT=235
 MinHIT=180
-EXP=13500
+EXP=12150
 ORO=0
 GiveEXPClan=4
 CollectibleCardIndex=236
@@ -8256,7 +8257,9 @@ NoMapInfo=1
 CollectibleCardIndex=322
 
 [NPC892]
-Name=Provisiones
+Name=Daniel <Supplies>
+Desc=Hello! Come and see this products, only here will you get the best provisions of all these lands.
+DescClose=See you soon!
 Body=6257
 Head=0
 NpcType=0
@@ -8268,6 +8271,7 @@ Obj3=29-1000
 
 [NPC896]
 Name=Eom <Tabernero del Meson>
+Desc=Hey, you! I notice in your eyes that you need something fresh. You?ve come to the right place!
 Body=6261
 Head=0
 NpcType=0
@@ -8277,6 +8281,7 @@ Obj1=43-1000
 Obj2=160-1000
 Obj3=42-1000
 CollectibleCardIndex=128
+NoMapInfo=1
 
 [NPC900]
 Name=Ululantis
@@ -12220,31 +12225,30 @@ Body=4185
 Head=0
 BodyIdle=4186
 Ataque1=4184
-HP=4500
+HP=8300
 NpcType=0
-EXP=3150
-ORO=105
-MaxHIT=120
-MinHIT=75
+EXP=10375
+ORO=160
+MaxHIT=240
+MinHIT=170
 GiveEXPClan=1
 Nivel=32
 DisabledInBattleServer=1
-DropCount=1
-Drop1=5181-1000-1-1
 
 [NPC1368]
-Name=Tyrannosaurus Magnus
+Name=Ancestral Rex
 Body=4181
 Head=0
 BodyIdle=4182
 Ataque1=4183
-HP=9500
+HP=45000
 Comercia=0
-EXP=0
-ORO=480
-MaxHIT=250
-MinHIT=150
+EXP=51750
+ORO=4500
+MaxHIT=255
+MinHIT=190
 NpcType=0
+GiveEXPClan=50
 
 [NPC1369]
 Name=Brown Hyena
@@ -12348,12 +12352,12 @@ Body=4163
 Head=0
 BodyIdle=4164
 Ataque1=4162
-HP=3600
+HP=8000
 Comercia=0
-EXP=3480
-ORO=120
-MaxHIT=95
-MinHIT=75
+EXP=9600
+ORO=150
+MaxHIT=230
+MinHIT=160
 NpcType=0
 
 [NPC1380]
@@ -12362,12 +12366,12 @@ Body=4160
 Head=0
 BodyIdle=4161
 Ataque1=4159
-HP=3600
+HP=5100
 Comercia=0
-EXP=3480
-ORO=120
-MaxHIT=95
-MinHIT=75
+EXP=5610
+ORO=95
+MaxHIT=195
+MinHIT=135
 NpcType=0
 
 [NPC1381]
@@ -12376,12 +12380,12 @@ Body=4157
 Head=0
 BodyIdle=4158
 Ataque1=4156
-HP=3600
+HP=4800
 Comercia=0
-EXP=3480
-ORO=120
-MaxHIT=95
-MinHIT=75
+EXP=5280
+ORO=90
+MaxHIT=190
+MinHIT=130
 NpcType=0
 
 [NPC1382]
@@ -12390,12 +12394,12 @@ Body=4153
 Head=0
 BodyIdle=4154
 Ataque1=4155
-HP=3600
+HP=5400
 Comercia=0
-EXP=3480
-ORO=120
-MaxHIT=95
-MinHIT=75
+EXP=6210
+ORO=100
+MaxHIT=205
+MinHIT=145
 NpcType=0
 
 [NPC1385]
@@ -13575,7 +13579,7 @@ Ataque1=5608
 HP=3500
 MaxHIT=165
 MinHIT=110
-EXP=2800
+EXP=4725
 ORO=0
 DropCount=2
 Drop1=5991-1-1-1
@@ -17836,6 +17840,22 @@ Objtype=4
 Agarrable=1
 Texto=Árbol
 
+[OBJ7]
+Name=Nueva puerta Nro 1 abierta
+GrhIndex=9099
+ObjType=6
+Agarrable=1
+Llave=0
+Texto=Nueva puerta Nro 1 abierta
+
+[OBJ8]
+Name=Nueva puerta Nro 1 cerrada
+GrhIndex=9100
+ObjType=6
+Agarrable=1
+Llave=0
+Texto=Nueva puerta Nro 1
+
 [OBJ9]
 Name=Fork
 GrhIndex=508
@@ -17892,6 +17912,21 @@ SkHerreria=0
 LingH=3
 LingP=0
 LingO=0
+
+[OBJ16]
+Name=Nueva puerta Nro 1 cerrada con llave
+GrhIndex=9100
+ObjType=6
+Agarrable=1
+Llave=1
+Texto=Nueva puerta Nro 1
+
+[OBJ17]
+Name=Llave casa Patreon Nueva puerta Nro 1
+GrhIndex=509
+ObjType=9
+Valor=0
+Texto=Con esta llave podrás abrir tu Casa Patreon.
 
 [OBJ18]
 Name=Árbol
@@ -19158,7 +19193,7 @@ SkHerreria=15
 
 [OBJ166]
 Name=Antidote
-GrhIndex=28750
+GrhIndex=100846
 ObjType=11
 Valor=30
 Texto=Cures the poison of the user who consumes it.
@@ -19190,6 +19225,99 @@ CollectibleCardImgPathing=448.png
 CollectibleCardIndex=448
 CollectibleCardRarity=1
 ObjType=57
+
+[OBJ171]
+Name=Nueva puerta Nro 1 abierta
+GrhIndex=9109
+ObjType=6
+Agarrable=1
+Llave=0
+Texto=Nueva puerta Nro 1 abierta
+
+[OBJ172]
+Name=Nueva puerta Nro 1 cerrada
+GrhIndex=9110
+ObjType=6
+Agarrable=1
+Llave=0
+Texto=Nueva puerta Nro 1
+
+[OBJ173]
+Name=Nueva puerta Nro 1 cerrada con llave
+GrhIndex=9110
+ObjType=6
+Agarrable=1
+Llave=1
+Texto=Nueva puerta Nro 1
+
+[OBJ175]
+Name=Llave casa Patreon Nueva puerta Nro 1
+GrhIndex=509
+ObjType=9
+Valor=0
+Texto=Con esta llave podrás abrir tu Casa Patreon.
+
+[OBJ176]
+Name=Nueva puerta Nro 1 abierta
+GrhIndex=9132
+ObjType=6
+Agarrable=1
+Llave=0
+Texto=Nueva puerta Nro 1 abierta
+
+[OBJ177]
+Name=Nueva puerta Nro 1 cerrada
+GrhIndex=9133
+ObjType=6
+Agarrable=1
+Llave=0
+Texto=Nueva puerta Nro 1
+
+[OBJ179]
+Name=Nueva puerta Nro 1 cerrada con llave
+GrhIndex=9133
+ObjType=6
+Agarrable=1
+Llave=1
+Texto=Nueva puerta Nro 1
+
+[OBJ180]
+Name=Llave casa Patreon Nueva puerta Nro 1
+GrhIndex=509
+ObjType=9
+Valor=0
+Texto=Con esta llave podrás abrir tu Casa Patreon.
+
+[OBJ181]
+Name=Nueva puerta Nro 1 abierta
+GrhIndex=12342
+ObjType=6
+Agarrable=1
+Llave=0
+Texto=Nueva puerta Nro 1 abierta
+
+[OBJ184]
+Name=Nueva puerta Nro 1 cerrada
+GrhIndex=12343
+ObjType=6
+Agarrable=1
+Llave=0
+Texto=Nueva puerta Nro 1
+
+[OBJ185]
+Name=Nueva puerta Nro 1 cerrada con llave
+GrhIndex=12343
+ObjType=6
+Agarrable=1
+Llave=1
+Texto=Nueva puerta Nro 1
+
+[OBJ186]
+Name=Llave casa Patreon Nueva puerta Nro 1
+GrhIndex=509
+ObjType=9
+Valor=0
+Texto=Con esta llave podrás abrir tu Casa Patreon.
 
 [OBJ187]
 Name=Miner's Pick
@@ -19374,35 +19502,35 @@ Agarrable=0
 Texto=Este cofre contiene pociones para aumentar tu fuerza y agilidad.
 
 [OBJ208]
-GrhIndex=49196
+GrhIndex=28721
 Name=Poción de Maná (I)
 ObjType=11
 Texto=Restaura un 4% de tu maná
 Valor=12
 
 [OBJ209]
-GrhIndex=49195
+GrhIndex=28722
 Name=Poción de Vida (I)
 ObjType=11
 Texto=Restaura 20 puntos de vida
 Valor=16
 
 [OBJ210]
-GrhIndex=49198
+GrhIndex=100851
 Name=Poción de Agilidad (I)
 ObjType=11
 Texto=Aumenta tu agilidad entre 2 y 3 puntos
 Valor=28
 
 [OBJ211]
-GrhIndex=49197
+GrhIndex=28723
 Name=Poción de Fuerza (I)
 ObjType=11
 Texto=Aumenta tu fuerza entre 2 y 4 puntos
 Valor=24
 
 [OBJ212]
-GrhIndex=49194
+GrhIndex=100852
 Name=Antidoto (B)
 texto=Cures the poison of the user who consumes it.
 ObjType=11
@@ -19423,6 +19551,37 @@ CollectibleCardImgPathing=446.png
 CollectibleCardIndex=446
 CollectibleCardRarity=1
 ObjType=57
+
+[OBJ215]
+Name=Nueva puerta Nro 1 abierta
+GrhIndex=12344
+ObjType=6
+Agarrable=1
+Llave=0
+Texto=Nueva puerta Nro 1 abierta
+
+[OBJ216]
+Name=Nueva puerta Nro 1 cerrada
+GrhIndex=12345
+ObjType=6
+Agarrable=1
+Llave=0
+Texto=Nueva puerta Nro 1
+
+[OBJ217]
+Name=Nueva puerta Nro 1 cerrada con llave
+GrhIndex=12345
+ObjType=6
+Agarrable=1
+Llave=1
+Texto=Nueva puerta Nro 1
+
+[OBJ218]
+Name=Llave casa Patreon Nueva puerta Nro 1
+GrhIndex=509
+ObjType=9
+Valor=0
+Texto=Con esta llave podrás abrir tu Casa Patreon.
 
 [OBJ225]
 GrhIndex=8497
@@ -24162,7 +24321,7 @@ Texto=Increase your agility between 3 and 5 points
 
 [OBJ890]
 Name=Violet potion (Alchemy)
-GrhIndex=28726
+GrhIndex=28750
 ObjType=11
 Valor=39
 SkPociones=25
@@ -25441,6 +25600,146 @@ MAXDEF=0
 MINDEF=0
 Valor=50
 texto=Change your appearance with this mask
+
+[OBJ1052]
+Name=Umbro <Montura de Caballo Oscuro>
+Texto=Te permite montar a Umbro
+GrhIndex=87236
+ObjType=44
+Valor=15000
+
+[OBJ1053]
+Name=Alabastro <Montura de Caballo Pretoriano>
+Texto=Te permite montar a Alabastro
+GrhIndex=24642
+ObjType=44
+Valor=15000
+
+[OBJ1054]
+Name=Putre <Montura de Caballo Zombie>
+Texto=Te permite montar a Putre
+GrhIndex=87235
+ObjType=44
+Valor=15000
+
+[OBJ1055]
+Name=Abis <Montura de Caballo Púrpura>
+Texto=Te permite montar a Abis
+GrhIndex=24663
+ObjType=44
+Valor=15000
+
+[OBJ1056]
+Name=Valquiria <Montura de Caballo Dorado>
+Texto=Te permite montar a Valquiria
+GrhIndex=87241
+ObjType=44
+Valor=15000
+
+[OBJ1057]
+Name=Prisma <Montura de Caballo de Arcoíris>
+Texto=Te permite montar a Prisma
+GrhIndex=87242
+ObjType=44
+Valor=15000
+
+[OBJ1058]
+Name=Ethereo <Montura de Caballo de Fuego Fatuo>
+Texto=Te permite montar a Ethereo
+GrhIndex=87243
+ObjType=44
+Valor=15000
+
+[OBJ1059]
+Name=Grivon <Montura de Caballo Gris>
+Texto=Te permite montar a Grivon
+GrhIndex=87244
+ObjType=44
+Valor=15000
+
+[OBJ1060]
+Name=Turion <Montura de Caballo Claro con Gemas>
+Texto=Te permite montar a Turion
+GrhIndex=24666
+ObjType=44
+Valor=15000
+
+[OBJ1061]
+Name=Dravok <Montura de Caballo Oscuro>
+Texto=Te permite montar a Dravok
+GrhIndex=24667
+ObjType=44
+Valor=15000
+
+[OBJ1062]
+Name=Verdan <Montura de Caballo Rúnico Verde>
+Texto=Te permite montar a Verdan
+GrhIndex=24668
+ObjType=44
+Valor=15000
+
+[OBJ1063]
+Name=Noctar <Montura de Caballo Oscuro Verde>
+Texto=Te permite montar a Noctar
+GrhIndex=24687
+ObjType=44
+Valor=15000
+
+[OBJ1064]
+Name=Glacir <Montura de Caballo de Hielo>
+Texto=Te permite montar a Glacir
+GrhIndex=601
+ObjType=44
+Valor=15000
+
+[OBJ1065]
+Name=Aurvak <Montura de Caballo Negro y Dorado>
+Texto=Te permite montar a Aurvak
+GrhIndex=24689
+ObjType=44
+Valor=15000
+
+[OBJ1066]
+Name=Aurelis <Montura de Unicornio Dorado>
+Texto=Te permite montar a Aurelis
+GrhIndex=24690
+ObjType=44
+Valor=15000
+
+[OBJ1067]
+Name=Grymor <Montura de Caballo Dorado Pétreo>
+Texto=Te permite montar a Grymor
+GrhIndex=24691
+ObjType=44
+Valor=15000
+
+[OBJ1068]
+Name=Lyvorn <Montura de Unicornio Azul>
+Texto=Te permite montar a Lyvorn
+GrhIndex=24692
+ObjType=44
+Valor=15000
+
+[OBJ1069]
+Name=Neythar <Montura de Caballo Escamoso>
+Texto=Te permite montar a Neythar
+GrhIndex=24693
+ObjType=44
+Valor=15000
+
+[OBJ1070]
+Name=Crymor <Montura de Caballo de Hielo>
+Texto=Te permite montar a Crymor
+GrhIndex=581
+ObjType=44
+Valor=15000
+
+[OBJ1071]
+Name=Galleon Fantasmal
+Texto=Requires 70 points in Sail
+GrhIndex=4547
+ObjType=31
+Valor=0
 
 [OBJ1072]
 Name=Carta April
@@ -26845,6 +27144,13 @@ Texto=The eye retains an unnatural cold.
 GrhIndex=38231
 ObjType=51
 Valor=0
+
+[OBJ1234]
+Name=Bonne <Skeletal Horse Mount>
+Texto=Allows you to ride Bonne
+GrhIndex=24665
+ObjType=44
+Valor=15000
 
 [OBJ1236]
 Name=Black Wizard hat
@@ -34548,6 +34854,14 @@ GrhIndex=38378
 ObjType=30
 Valor=0
 
+[OBJ2619]
+Name=Coal deposit
+Info=Yacimiento de Carbón
+GrhIndex=16886
+ObjType=22
+Agarrable=1
+Texto=Coalfield
+
 [OBJ2634]
 GrhIndex=55401
 Name=Corazón del Leviatán
@@ -38774,7 +39088,7 @@ Texto=Only Authorized will be able to enter
 [OBJ3075]
 Name=Frasco de Alquimista
 Texto=Necesario para crear pociones a través de la Alquimia
-GrhIndex=28704
+GrhIndex=28747
 ObjType=29
 Valor=8
 
@@ -48124,7 +48438,7 @@ Texto=Vestimenta de Esclavo
 
 [OBJ4334]
 Name=Violet Potion (P)
-GrhIndex=49194
+GrhIndex=100850
 ObjType=11
 Valor=2
 DESTRUYE=1
@@ -48132,7 +48446,7 @@ Texto=Cure the poison.
 
 [OBJ4335]
 Name=Health potion (P)
-GrhIndex=49195
+GrhIndex=28732
 ObjType=11
 Valor=2
 DESTRUYE=1
@@ -48140,7 +48454,7 @@ Texto=Restores 15 health points
 
 [OBJ4336]
 Name=Mana potion(P)
-GrhIndex=49196
+GrhIndex=28731
 ObjType=11
 Valor=2
 DESTRUYE=1
@@ -48148,7 +48462,7 @@ Texto=Restore 3% of your mana
 
 [OBJ4337]
 Name=Agility Potion (P)
-GrhIndex=49198
+GrhIndex=100849
 ObjType=11
 Valor=4
 DESTRUYE=1
@@ -48156,7 +48470,7 @@ Texto=Temporarily increases your agility
 
 [OBJ4338]
 Name=Strength Potion (P)
-GrhIndex=49197
+GrhIndex=28733
 ObjType=11
 Valor=3
 DESTRUYE=1
@@ -53625,6 +53939,61 @@ CollectibleCardIndex=266
 CollectibleCardRarity=1
 ObjType=57
 
+[OBJ6751]
+Name=Cangrejo gigante
+Texto=Exclusive Event Mount
+GrhIndex=8965
+ObjType=44
+Valor=0
+
+[OBJ6755]
+Name=Superior Life Potion (Alchemy)
+Texto=Restores 50 health points. Only obtainable through Alchemy or commissions.
+GrhIndex=28722
+ObjType=11
+Valor=50
+Hechizo=285
+SkPociones=50
+FlorRoja=2
+FrascoAlq=1
+Mortero=1
+
+[OBJ6756]
+Name=Superior Mana Potion (Alchemy)
+Texto=Restores 7% of your mana. Only obtainable through Alchemy or commissions.
+GrhIndex=28721
+ObjType=11
+Valor=0
+Hechizo=286
+SkPociones=60
+FlorOceano=2
+FrascoAlq=1
+Mortero=1
+
+[OBJ6757]
+Name=Superior Agility Potion (Alchemy)
+Texto=Increases agility between 4 and 7 points for 110 seconds.
+GrhIndex=28725
+ObjType=11
+Valor=0
+Hechizo=288
+SkPociones=70
+ColaDeZorro=2
+FrascoAlq=1
+Mortero=1
+
+[OBJ6758]
+Name=Superior Strength Potion (Alchemy)
+Texto=Increases strength between 4 and 7 points for 110 seconds.
+GrhIndex=28723
+ObjType=11
+Valor=0
+Hechizo=287
+SkPociones=80
+Tuna=2
+FrascoAlq=1
+Mortero=1
+
 [OBJ9000]
 Name=Carpentry Manual
 GrhIndex=49210
@@ -56313,7 +56682,7 @@ RopajeGnoma=2615
 [OBJ5996]
 Name=Maná Potion (Alchemy)
 Texto=Restore 5% of your mana
-GrhIndex=28721
+GrhIndex=100844
 ObjType=11
 Valor=24
 Hechizo=286
@@ -56324,8 +56693,8 @@ SkPociones=20
 
 [OBJ5997]
 Name=Life Potion (Alchemy)
-Texto=Restore 27 Health points
-GrhIndex=28722
+Texto=Restores 30 health points
+GrhIndex=100845
 ObjType=11
 Valor=30
 Hechizo=285
@@ -56337,7 +56706,7 @@ SkPociones=0
 [OBJ5998]
 Name=Agility Potion (Alchemy)
 Texto=Increase your agility between 3 and 6 points
-GrhIndex=28725
+GrhIndex=28751
 ObjType=11
 Valor=48
 Hechizo=288
@@ -56349,7 +56718,7 @@ SkPociones=35
 [OBJ5999]
 Name=Strength Potion (Alchemy)
 Texto=Increase your strength between 3 and 5 points
-GrhIndex=28723
+GrhIndex=28752
 ObjType=11
 Valor=42
 Hechizo=287
