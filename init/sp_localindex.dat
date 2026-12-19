@@ -15385,7 +15385,7 @@ Texto=Monedas de Oro
 [OBJ13]
 Name=Cartel
 Info=Herrería
-GrhIndex=95000
+GrhIndex=151594
 ObjType=8
 Texto=Armas y armaduras de excelente calidad, forjadas con los metales más preciados de estas tierras. Todo esto puede ser tuyo por un módico precio.
 Agarrable=1
@@ -17447,7 +17447,7 @@ Texto=Llave del Gran Consejo de Banderbill
 [OBJ315]
 Name=Cartel
 Info=Muelles
-GrhIndex=95002
+GrhIndex=151595
 ObjType=8
 Texto=¡Bienvenido viajero! Sea cauteloso, no querrá que alguno de los resquebrajadizos tablones le jueguen una mala pasada antes de partir.
 Agarrable=1
@@ -21461,7 +21461,7 @@ ObjType=57
 [OBJ860]
 Name=Cartel
 Info=Dungeon Zero
-GrhIndex=95003
+GrhIndex=151596
 ObjType=8
 Texto=Has navegado días y noches para llegar aquí. ¡No te detengas mucho tiempo leyendo este cartel, la isla es habitada por grandes dragones, y en el interior de esta caverna se esconden criaturas infernales! ¡Desenvaina tu espada antes de ingresar!
 Agarrable=1
@@ -22538,7 +22538,7 @@ Texto=Defensa 8/12
 
 [OBJ1000]
 Name=Escudo de Plata
-GrhIndex=95021
+GrhIndex=151614
 ObjType=16
 MAXDEF=2
 MINDEF=5
@@ -26615,7 +26615,7 @@ Texto=Te lleva hacia un mundo desconocido.
 
 [OBJ1597]
 Name=Runa para Daga Rusa
-GrhIndex=95004
+GrhIndex=151597
 Objtype=50
 Texto=Te permite ir a la casa donde se juega la daga Rusa.
 
@@ -27145,7 +27145,7 @@ MinDef=4
 
 [OBJ1723]
 Name=Adarga Natural (Cazador)
-GrhIndex=95022
+GrhIndex=151615
 ObjType=16
 MAXDEF=2
 MINDEF=2

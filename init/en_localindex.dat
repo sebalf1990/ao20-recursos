@@ -17868,7 +17868,7 @@ Texto=Monedas de Oro
 [OBJ13]
 Name=Sign
 Info=Herrería
-GrhIndex=95000
+GrhIndex=151594
 ObjType=8
 Texto=Weapons and armor of excellent quality, forged with the most precious metals of these lands. All this can be yours for a small price.
 Agarrable=1
@@ -19930,7 +19930,7 @@ Texto=Llave del Gran Consejo de Banderbill
 [OBJ315]
 Name=Sign
 Info=Muelles
-GrhIndex=95002
+GrhIndex=151595
 ObjType=8
 Texto=Welcome traveler! Be careful, you don y of the brittle planks to play tricks on you before you leave.
 Agarrable=1
@@ -23944,7 +23944,7 @@ ObjType=57
 [OBJ860]
 Name=Sign
 Info=Dungeon Zero
-GrhIndex=95003
+GrhIndex=151596
 ObjType=8
 Texto=You
 Agarrable=1
@@ -25021,7 +25021,7 @@ Valor=1500
 
 [OBJ1000]
 Name=Escudo de Plata
-GrhIndex=95021
+GrhIndex=151614
 ObjType=16
 MAXDEF=2
 MINDEF=5
@@ -29098,7 +29098,7 @@ Texto=It takes you into an unknown world.
 
 [OBJ1597]
 Name=Rune of russian dagger
-GrhIndex=95004
+GrhIndex=151597
 Objtype=50
 Texto=It allows you to go to the house where the Russian dagger is played.
 
@@ -29628,7 +29628,7 @@ MinDef=4
 
 [OBJ1723]
 Name=Natural Shield (Hunter)
-GrhIndex=95022
+GrhIndex=151615
 ObjType=16
 MAXDEF=2
 MINDEF=2
