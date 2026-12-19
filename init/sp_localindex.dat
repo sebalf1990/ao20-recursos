@@ -15850,6 +15850,7 @@ GrhIndex=12731
 ObjType=15
 Agarrable=1
 Texto=Fogata
+CreaParticulaPiso=355
 
 [OBJ64]
 Name=Carta Xin

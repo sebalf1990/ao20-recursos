@@ -71,7 +71,9 @@ def main(carpeta_base=None):
             "RopajeElfoOscuro", "RopajeEnana", "RopajeEnano", "RopajeGnoma", "RopajeGnomo", "RopajeHumana", "RopajeHumano",        "RopajeOrca",
             "RopajeOrco",
             # collectible cards: the client draws CollectibleCardImgPathing in frmCollectibleCard (Recursos.bas)
-            "CollectibleCardImgPathing", "CollectibleCardIndex", "CollectibleCardRarity"
+            "CollectibleCardImgPathing", "CollectibleCardIndex", "CollectibleCardRarity",
+            # floor particle / own light drawn by the client (Recursos.bas, Protocol.bas): campfire smoke OBJ63
+            "CreaParticulaPiso", "CreaLuz"
         ],
         "QUE": [
             "Name", "Desc", "DescFinal", "NextQuest", "Nombre", "PosMap", "Repetible", "RequiredLevel",

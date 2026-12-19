@@ -1381,6 +1381,7 @@ GrhIndex=12731
 ObjType=15
 Agarrable=1
 Texto=Fogata
+CreaParticulaPiso=355
 
 [OBJ64] 'Carta del pack oficial 2026-10-01 (plan 23.005)
 Name=Carta Xin
