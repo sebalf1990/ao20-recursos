@@ -6997,6 +6997,72 @@ HeadOffsetY=-73
 Speed=1.0000
 BodyOffsetY=6
 
+[BODY909]
+Std=21
+FileNum=4231
+HeadOffsetX=0
+HeadOffsetY=-60
+Speed=0.666
+AnimateOnIdle=1
+
+[BODY910]
+Std=161
+FileNum=4231
+HeadOffsetX=0
+HeadOffsetY=-60
+Speed=0.666
+
+[BODY911]
+Std=96
+FileNum=4231
+HeadOffsetX=0
+HeadOffsetY=-60
+Speed=0.666
+
+[BODY912]
+Std=21
+FileNum=4232
+HeadOffsetX=0
+HeadOffsetY=-60
+Speed=0.666
+AnimateOnIdle=1
+
+[BODY913]
+Std=161
+FileNum=4232
+HeadOffsetX=0
+HeadOffsetY=-60
+Speed=0.666
+
+[BODY914]
+Std=96
+FileNum=4232
+HeadOffsetX=0
+HeadOffsetY=-60
+Speed=0.666
+
+[BODY915]
+Std=21
+FileNum=4233
+HeadOffsetX=0
+HeadOffsetY=-60
+Speed=0.666
+AnimateOnIdle=1
+
+[BODY916]
+Std=161
+FileNum=4233
+HeadOffsetX=0
+HeadOffsetY=-60
+Speed=0.666
+
+[BODY917]
+Std=96
+FileNum=4233
+HeadOffsetX=0
+HeadOffsetY=-60
+Speed=0.666
+
 [BODY1000]
 Std=1
 FileNum=1201
@@ -33137,94 +33203,6 @@ BodyOffsetX=16
 BodyOffsetY=0
 AnimateOnIdle=1
 
-[BODY5810]
-Walk1=89890	 ' arriba
-Walk2=89890	 ' derecha
-Walk3=89890	 ' abajo
-Walk4=89890	 ' izq
-HeadOffsetX=0
-HeadOffsetY=-50
-BodyOffsetX=0
-BodyOffsetY=0
-AnimateOnIdle=1
-
-[BODY5811]
-Walk1=89892	 ' arriba
-Walk2=89892	 ' derecha
-Walk3=89892	 ' abajo
-Walk4=89892	 ' izq
-HeadOffsetX=0
-HeadOffsetY=-50
-BodyOffsetX=0
-BodyOffsetY=0
-AnimateOnIdle=1
-
-[BODY5812]
-Walk1=89894	 ' arriba
-Walk2=89894	 ' derecha
-Walk3=89894	 ' abajo
-Walk4=89894	 ' izq
-HeadOffsetX=0
-HeadOffsetY=-50
-BodyOffsetX=0
-BodyOffsetY=0
-AnimateOnIdle=1
-
-[BODY5813]
-Walk1=89896	 ' arriba
-Walk2=89896	 ' derecha
-Walk3=89896	 ' abajo
-Walk4=89896	 ' izq
-HeadOffsetX=0
-HeadOffsetY=-50
-BodyOffsetX=0
-BodyOffsetY=0
-AnimateOnIdle=1
-
-[BODY5814]
-Walk1=89898	 ' arriba
-Walk2=89898	 ' derecha
-Walk3=89898	 ' abajo
-Walk4=89898	 ' izq
-HeadOffsetX=0
-HeadOffsetY=-50
-BodyOffsetX=0
-BodyOffsetY=0
-AnimateOnIdle=1
-
-[BODY5815]
-Walk1=89900	 ' arriba
-Walk2=89900	 ' derecha
-Walk3=89900	 ' abajo
-Walk4=89900	 ' izq
-HeadOffsetX=0
-HeadOffsetY=-50
-BodyOffsetX=0
-BodyOffsetY=0
-AnimateOnIdle=1
-
-[BODY5816]
-Walk1=89901	 ' arriba
-Walk2=89901	 ' derecha
-Walk3=89901	 ' abajo
-Walk4=89901	 ' izq
-HeadOffsetX=0
-HeadOffsetY=-50
-BodyOffsetX=0
-BodyOffsetY=0
-AnimateOnIdle=1
-
-[BODY5817]
-Walk1=89902	 ' arriba
-Walk2=89902	 ' derecha
-Walk3=89902	 ' abajo
-Walk4=89902	 ' izq
-HeadOffsetX=0
-HeadOffsetY=-52
-BodyOffsetX=0
-BodyOffsetY=0
-AnimateOnIdle=1
-
 [BODY5818]
 Walk1=89903	 ' arriba
 Walk2=89903	 ' derecha
@@ -33507,17 +33485,6 @@ FileNum=4021
 HeadOffsetX=0
 HeadOffsetY=-2
 Speed=0.5526
-
-[BODY6016]
-Walk1=89891	 ' arriba
-Walk2=89891	 ' derecha
-Walk3=89891	 ' abajo
-Walk4=89891	 ' izq
-HeadOffsetX=0
-HeadOffsetY=-50
-BodyOffsetX=0
-BodyOffsetY=0
-AnimateOnIdle=1
 
 [BODY6017]
 Std=199
