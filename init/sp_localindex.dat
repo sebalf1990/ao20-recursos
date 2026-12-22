@@ -1,9 +1,9 @@
 [INIT]
-NUMEROHECHIZO=425
+NUMEROHECHIZO=447
 NUMLOCALEMSG=9094
 NUMMAPAS=750
 NUMNPCS=9063
-NUMOBJS=9237
+NUMOBJS=9259
 NUMQUESTS=906
 NUMSUGERENCIAS=6
 
@@ -2101,7 +2101,7 @@ Body=901
 Head=118
 NpcType=0
 Comercia=1
-NROITEMS=27
+NROITEMS=40
 Obj1=2765-100
 Obj2=2764-100
 Obj3=2763-100
@@ -7770,7 +7770,7 @@ Body=6210
 Head=0
 NpcType=0
 Comercia=1
-NROITEMS=27
+NROITEMS=40
 Obj1=2765-100
 Obj2=2764-100
 Obj3=2763-100
@@ -7893,7 +7893,7 @@ Body=6239
 Head=0
 NpcType=0
 Comercia=1
-NROITEMS=27
+NROITEMS=40
 Obj1=2763-100
 Obj2=2764-100
 Obj3=2766-100
@@ -7965,7 +7965,7 @@ Body=430
 Head=0
 NpcType=0
 Comercia=1
-NROITEMS=14
+NROITEMS=23
 Obj1=1651-100
 Obj2=1655-100
 Obj3=1654-100
@@ -8004,7 +8004,7 @@ Body=453
 Head=0
 NpcType=0
 Comercia=1
-NROITEMS=19
+NROITEMS=28
 Obj1=1655-100
 Obj2=1654-100
 Obj3=1651-100
@@ -9081,7 +9081,7 @@ Body=457
 Head=0
 NpcType=0
 Comercia=1
-NROITEMS=10
+NROITEMS=23
 Obj1=2763-100
 Obj2=2764-100
 Obj3=2766-100
@@ -10676,7 +10676,7 @@ Body=6238
 Head=0
 NpcType=0
 Comercia=1
-NROITEMS=36
+NROITEMS=41
 Obj1=2765-100
 Obj2=2763-100
 Obj3=2764-100
@@ -10834,7 +10834,7 @@ Body=6237
 Head=0
 NpcType=0
 Comercia=1
-NROITEMS=36
+NROITEMS=41
 Obj1=2765-1000
 Obj2=2763-100
 Obj3=2764-100
@@ -12087,7 +12087,7 @@ StaRequerido=400
 
 [HECHIZO11]
 Nombre=Curar veneno
-Desc=Cura el envenenamiento del personaje seleccionado.
+Desc=Cura el veneno común y el Veneno Menor del personaje seleccionado. No quita Hemotoxina ni Neurotoxina.
 PalabrasMagicas=NIHIL VED
 HechizeroMsg=Has curado a
 TargetMsg=te ha curado del envenenamiento.
@@ -15309,6 +15309,275 @@ IconoIndex=49098
 Nombre=Receta: Espinas Legendarias
 Desc=¡Ya puedes forjar la Coraza de Púas de Acero, la Casaca de Espinas Negra, el Yelmo de Púas de Acero y la Égida de Espinas!
 IconoIndex=49099
+
+[HECHIZO426]
+Nombre=Llamarada
+Desc=Causa de 36 a 44 puntos de daño y deja al objetivo con Quemadura Menor.
+PalabrasMagicas=IGNIS VED
+HechizeroMsg=Has lanzado Llamarada sobre
+TargetMsg=lanzó Llamarada sobre vos.
+PropioMsg=Has lanzado Llamarada sobre ti.
+IconoIndex=35691
+MinSkill=65
+ManaRequerido=170
+StaRequerido=50
+
+[HECHIZO427]
+Nombre=Golpe Ígneo
+Desc=Causa de 30 a 38 puntos de daño y deja al objetivo con Quemadura Menor.
+PalabrasMagicas=IGNIS FERRUM
+HechizeroMsg=Has lanzado Golpe Ígneo sobre
+TargetMsg=lanzó Golpe Ígneo sobre vos.
+PropioMsg=Has lanzado Golpe Ígneo sobre ti.
+IconoIndex=35691
+MinSkill=62
+ManaRequerido=150
+StaRequerido=50
+
+[HECHIZO428]
+Nombre=Lanza de Escarcha
+Desc=Causa de 34 a 42 puntos de daño y deja al objetivo con Congelación Menor.
+PalabrasMagicas=GLACIES HASTA
+HechizeroMsg=Has lanzado Lanza de Escarcha sobre
+TargetMsg=lanzó Lanza de Escarcha sobre vos.
+PropioMsg=Has lanzado Lanza de Escarcha sobre ti.
+IconoIndex=32417
+MinSkill=70
+ManaRequerido=190
+StaRequerido=50
+CoolDown=6
+
+[HECHIZO429]
+Nombre=Salpicadura Ácida
+Desc=Causa de 34 a 42 puntos de daño y deja al objetivo con Corrosión Menor.
+PalabrasMagicas=ACIDUM VED
+HechizeroMsg=Has lanzado Salpicadura Ácida sobre
+TargetMsg=lanzó Salpicadura Ácida sobre vos.
+PropioMsg=Has lanzado Salpicadura Ácida sobre ti.
+IconoIndex=32442
+MinSkill=70
+ManaRequerido=190
+StaRequerido=50
+
+[HECHIZO430]
+Nombre=Tajo Sangrante
+Desc=Causa de 30 a 36 puntos de daño y deja al objetivo con Sangrado Menor, que se acumula hasta 3 veces.
+PalabrasMagicas=SANGUIS FERRUM
+HechizeroMsg=Has lanzado Tajo Sangrante sobre
+TargetMsg=lanzó Tajo Sangrante sobre vos.
+PropioMsg=Has lanzado Tajo Sangrante sobre ti.
+IconoIndex=35729
+MinSkill=62
+ManaRequerido=150
+StaRequerido=50
+
+[HECHIZO431]
+Nombre=Combustión
+Desc=Causa de 55 a 63 puntos de daño y deja al objetivo con Quemadura.
+PalabrasMagicas=IGNIS MAXIMA
+HechizeroMsg=Has lanzado Combustión sobre
+TargetMsg=lanzó Combustión sobre vos.
+PropioMsg=Has lanzado Combustión sobre ti.
+IconoIndex=35691
+MinSkill=90
+ManaRequerido=500
+StaRequerido=110
+
+[HECHIZO432]
+Nombre=Abrazo Glacial
+Desc=Causa de 48 a 56 puntos de daño y deja al objetivo con Congelación.
+PalabrasMagicas=GLACIES MAXIMA
+HechizeroMsg=Has lanzado Abrazo Glacial sobre
+TargetMsg=lanzó Abrazo Glacial sobre vos.
+PropioMsg=Has lanzado Abrazo Glacial sobre ti.
+IconoIndex=32417
+MinSkill=90
+ManaRequerido=480
+StaRequerido=110
+CoolDown=10
+
+[HECHIZO433]
+Nombre=Vitriolo
+Desc=Causa de 52 a 60 puntos de daño y deja al objetivo con Corrosión.
+PalabrasMagicas=ACIDUM MAXIMA
+HechizeroMsg=Has lanzado Vitriolo sobre
+TargetMsg=lanzó Vitriolo sobre vos.
+PropioMsg=Has lanzado Vitriolo sobre ti.
+IconoIndex=32442
+MinSkill=90
+ManaRequerido=480
+StaRequerido=110
+
+[HECHIZO434]
+Nombre=Ventisca
+Desc=Causa de 28 a 34 puntos de daño a todos en un área de 3x3 y deja Congelación Leve.
+PalabrasMagicas=GLACIES TEMPESTAS
+HechizeroMsg=Has lanzado Ventisca sobre
+TargetMsg=lanzó Ventisca sobre vos.
+PropioMsg=Has lanzado Ventisca sobre ti.
+IconoIndex=32417
+MinSkill=95
+ManaRequerido=750
+StaRequerido=150
+CoolDown=10
+
+[HECHIZO435]
+Nombre=Nube Tóxica
+Desc=Envenena a todos en un área de 3x3 con Veneno Menor durante 12 segundos.
+PalabrasMagicas=NUBES VENENUM
+HechizeroMsg=Has lanzado Nube Tóxica sobre
+TargetMsg=lanzó Nube Tóxica sobre vos.
+PropioMsg=Has lanzado Nube Tóxica sobre ti.
+IconoIndex=35692
+MinSkill=90
+ManaRequerido=650
+StaRequerido=130
+CoolDown=12
+
+[HECHIZO436]
+Nombre=Dardo Venenoso
+Desc=Envenena al objetivo con Veneno Menor durante 12 segundos.
+PalabrasMagicas=VENENUM VED
+HechizeroMsg=Has lanzado Dardo Venenoso sobre
+TargetMsg=lanzó Dardo Venenoso sobre vos.
+PropioMsg=Has lanzado Dardo Venenoso sobre ti.
+IconoIndex=35692
+MinSkill=35
+ManaRequerido=60
+StaRequerido=15
+
+[HECHIZO437]
+Nombre=Hemotoxina
+Desc=Aplica Hemotoxina durante 16 segundos. Cada vez que la repetís acumula más daño, hasta 4 veces.
+PalabrasMagicas=VENENUM SANGUIS
+HechizeroMsg=Has lanzado Hemotoxina sobre
+TargetMsg=lanzó Hemotoxina sobre vos.
+PropioMsg=Has lanzado Hemotoxina sobre ti.
+IconoIndex=35692
+MinSkill=70
+ManaRequerido=120
+StaRequerido=30
+
+[HECHIZO438]
+Nombre=Neurotoxina
+Desc=Durante 10 segundos baja la puntería, la evasión y la regeneración de maná del objetivo, y puede hacerle fallar hechizos.
+PalabrasMagicas=VENENUM MENTIS
+HechizeroMsg=Has lanzado Neurotoxina sobre
+TargetMsg=lanzó Neurotoxina sobre vos.
+PropioMsg=Has lanzado Neurotoxina sobre ti.
+IconoIndex=35692
+MinSkill=80
+ManaRequerido=300
+StaRequerido=70
+CoolDown=20
+
+[HECHIZO439]
+Nombre=Envenenar Arma
+Desc=Unta el arma con Veneno Menor: 8 cargas, 60% por golpe, 60 segundos.
+PalabrasMagicas=VENENUM FERRUM
+HechizeroMsg=Has lanzado Envenenar Arma sobre
+TargetMsg=lanzó Envenenar Arma sobre vos.
+PropioMsg=Has lanzado Envenenar Arma sobre ti.
+IconoIndex=35692
+MinSkill=50
+ManaRequerido=120
+StaRequerido=30
+
+[HECHIZO440]
+Nombre=Hoja de Hemotoxina
+Desc=Unta el arma con Hemotoxina: 8 cargas, 50% por golpe, 60 segundos.
+PalabrasMagicas=VENENUM SANGUIS FERRUM
+HechizeroMsg=Has lanzado Hoja de Hemotoxina sobre
+TargetMsg=lanzó Hoja de Hemotoxina sobre vos.
+PropioMsg=Has lanzado Hoja de Hemotoxina sobre ti.
+IconoIndex=35692
+MinSkill=75
+ManaRequerido=250
+StaRequerido=60
+
+[HECHIZO441]
+Nombre=Hoja de Neurotoxina
+Desc=Unta el arma con Neurotoxina: 5 cargas, 50% por golpe, 60 segundos.
+PalabrasMagicas=VENENUM MENTIS FERRUM
+HechizeroMsg=Has lanzado Hoja de Neurotoxina sobre
+TargetMsg=lanzó Hoja de Neurotoxina sobre vos.
+PropioMsg=Has lanzado Hoja de Neurotoxina sobre ti.
+IconoIndex=35692
+MinSkill=85
+ManaRequerido=320
+StaRequerido=70
+
+[HECHIZO442]
+Nombre=Purificación
+Desc=Limpia todas las toxinas del personaje seleccionado.
+PalabrasMagicas=PURGA VENENUM
+HechizeroMsg=Has lanzado Purificación sobre
+TargetMsg=lanzó Purificación sobre vos.
+PropioMsg=Has lanzado Purificación sobre ti.
+IconoIndex=35684
+MinSkill=60
+ManaRequerido=150
+StaRequerido=30
+
+[HECHIZO443]
+Nombre=Encantar Arma: Fuego
+Desc=Suma de 3 a 4 puntos de daño por golpe y a veces quema. 8 cargas, 40 segundos.
+PalabrasMagicas=FERRUM IGNIS
+HechizeroMsg=Has lanzado Encantar Arma: Fuego sobre
+TargetMsg=lanzó Encantar Arma: Fuego sobre vos.
+PropioMsg=Has lanzado Encantar Arma: Fuego sobre ti.
+IconoIndex=35691
+MinSkill=55
+ManaRequerido=130
+StaRequerido=30
+
+[HECHIZO444]
+Nombre=Encantar Arma: Escarcha
+Desc=Suma de 3 a 4 puntos de daño por golpe y a veces congela. 8 cargas, 40 segundos.
+PalabrasMagicas=FERRUM GLACIES
+HechizeroMsg=Has lanzado Encantar Arma: Escarcha sobre
+TargetMsg=lanzó Encantar Arma: Escarcha sobre vos.
+PropioMsg=Has lanzado Encantar Arma: Escarcha sobre ti.
+IconoIndex=32417
+MinSkill=55
+ManaRequerido=130
+StaRequerido=30
+
+[HECHIZO445]
+Nombre=Encantar Arma: Ácido
+Desc=Suma de 3 a 4 puntos de daño por golpe y a veces corroe. 8 cargas, 40 segundos.
+PalabrasMagicas=FERRUM ACIDUM
+HechizeroMsg=Has lanzado Encantar Arma: Ácido sobre
+TargetMsg=lanzó Encantar Arma: Ácido sobre vos.
+PropioMsg=Has lanzado Encantar Arma: Ácido sobre ti.
+IconoIndex=32442
+MinSkill=55
+ManaRequerido=130
+StaRequerido=30
+
+[HECHIZO446]
+Nombre=Encantar Arma: Arcano
+Desc=Suma de 4 a 6 puntos de daño por golpe. 8 cargas, 40 segundos.
+PalabrasMagicas=FERRUM ARCANUM
+HechizeroMsg=Has lanzado Encantar Arma: Arcano sobre
+TargetMsg=lanzó Encantar Arma: Arcano sobre vos.
+PropioMsg=Has lanzado Encantar Arma: Arcano sobre ti.
+IconoIndex=32408
+MinSkill=55
+ManaRequerido=130
+StaRequerido=30
+
+[HECHIZO447]
+Nombre=Encantar Arma: Sangrado
+Desc=Suma de 3 a 4 puntos de daño por golpe y a veces hace sangrar. 8 cargas, 40 segundos.
+PalabrasMagicas=FERRUM SANGUIS
+HechizeroMsg=Has lanzado Encantar Arma: Sangrado sobre
+TargetMsg=lanzó Encantar Arma: Sangrado sobre vos.
+PropioMsg=Has lanzado Encantar Arma: Sangrado sobre ti.
+IconoIndex=35729
+MinSkill=55
+ManaRequerido=130
+StaRequerido=30
 
 [OBJ1]
 Name=Manzana Roja
@@ -32484,7 +32753,7 @@ Name=Curar Veneno
 GrhIndex=609
 Valor=1500
 Objtype=24
-Texto=Cura el veneno.
+Texto=Cura el veneno común y el Veneno Menor.
 
 [OBJ2765]
 Name=Dardo Mágico
@@ -61460,6 +61729,160 @@ GrhIndex=969
 ObjType=21
 Valor=0
 Texto=Amuleto de prueba: suma 25% al daño magico.
+
+[OBJ9238]
+Name=Llamarada
+GrhIndex=609
+ObjType=24
+Valor=75000
+Texto=Causa de 36 a 44 puntos de daño y deja al objetivo con Quemadura Menor.
+
+[OBJ9239]
+Name=Golpe Ígneo
+GrhIndex=609
+ObjType=24
+Valor=80000
+Texto=Causa de 30 a 38 puntos de daño y deja al objetivo con Quemadura Menor.
+
+[OBJ9240]
+Name=Lanza de Escarcha
+GrhIndex=609
+ObjType=24
+Valor=90000
+Texto=Causa de 34 a 42 puntos de daño y deja al objetivo con Congelación Menor.
+
+[OBJ9241]
+Name=Salpicadura Ácida
+GrhIndex=609
+ObjType=24
+Valor=90000
+Texto=Causa de 34 a 42 puntos de daño y deja al objetivo con Corrosión Menor.
+
+[OBJ9242]
+Name=Tajo Sangrante
+GrhIndex=609
+ObjType=24
+Valor=80000
+Texto=Causa de 30 a 36 puntos de daño y deja al objetivo con Sangrado Menor, que se acumula hasta 3 veces.
+
+[OBJ9243]
+Name=Combustión
+GrhIndex=609
+ObjType=24
+Valor=1200000
+Texto=Causa de 55 a 63 puntos de daño y deja al objetivo con Quemadura.
+
+[OBJ9244]
+Name=Abrazo Glacial
+GrhIndex=609
+ObjType=24
+Valor=1100000
+Texto=Causa de 48 a 56 puntos de daño y deja al objetivo con Congelación.
+
+[OBJ9245]
+Name=Vitriolo
+GrhIndex=609
+ObjType=24
+Valor=1000000
+Texto=Causa de 52 a 60 puntos de daño y deja al objetivo con Corrosión.
+
+[OBJ9246]
+Name=Ventisca
+GrhIndex=609
+ObjType=24
+Valor=1800000
+Texto=Causa de 28 a 34 puntos de daño a todos en un área de 3x3 y deja Congelación Leve.
+
+[OBJ9247]
+Name=Nube Tóxica
+GrhIndex=609
+ObjType=24
+Valor=1500000
+Texto=Envenena a todos en un área de 3x3 con Veneno Menor durante 12 segundos.
+
+[OBJ9248]
+Name=Dardo Venenoso
+GrhIndex=609
+ObjType=24
+Valor=25000
+Texto=Envenena al objetivo con Veneno Menor durante 12 segundos.
+
+[OBJ9249]
+Name=Hemotoxina
+GrhIndex=609
+ObjType=24
+Valor=150000
+Texto=Aplica Hemotoxina durante 16 segundos. Cada vez que la repetís acumula más daño, hasta 4 veces.
+
+[OBJ9250]
+Name=Neurotoxina
+GrhIndex=609
+ObjType=24
+Valor=400000
+Texto=Durante 10 segundos baja la puntería, la evasión y la regeneración de maná del objetivo, y puede hacerle fallar hechizos.
+
+[OBJ9251]
+Name=Envenenar Arma
+GrhIndex=609
+ObjType=24
+Valor=60000
+Texto=Unta el arma con Veneno Menor: 8 cargas, 60% por golpe, 60 segundos.
+
+[OBJ9252]
+Name=Hoja de Hemotoxina
+GrhIndex=609
+ObjType=24
+Valor=250000
+Texto=Unta el arma con Hemotoxina: 8 cargas, 50% por golpe, 60 segundos.
+
+[OBJ9253]
+Name=Hoja de Neurotoxina
+GrhIndex=609
+ObjType=24
+Valor=400000
+Texto=Unta el arma con Neurotoxina: 5 cargas, 50% por golpe, 60 segundos.
+
+[OBJ9254]
+Name=Purificación
+GrhIndex=609
+ObjType=24
+Valor=80000
+Texto=Limpia todas las toxinas del personaje seleccionado.
+
+[OBJ9255]
+Name=Encantar Arma: Fuego
+GrhIndex=609
+ObjType=24
+Valor=70000
+Texto=Suma de 3 a 4 puntos de daño por golpe y a veces quema. 8 cargas, 40 segundos.
+
+[OBJ9256]
+Name=Encantar Arma: Escarcha
+GrhIndex=609
+ObjType=24
+Valor=70000
+Texto=Suma de 3 a 4 puntos de daño por golpe y a veces congela. 8 cargas, 40 segundos.
+
+[OBJ9257]
+Name=Encantar Arma: Ácido
+GrhIndex=609
+ObjType=24
+Valor=70000
+Texto=Suma de 3 a 4 puntos de daño por golpe y a veces corroe. 8 cargas, 40 segundos.
+
+[OBJ9258]
+Name=Encantar Arma: Arcano
+GrhIndex=609
+ObjType=24
+Valor=70000
+Texto=Suma de 4 a 6 puntos de daño por golpe. 8 cargas, 40 segundos.
+
+[OBJ9259]
+Name=Encantar Arma: Sangrado
+GrhIndex=609
+ObjType=24
+Valor=70000
+Texto=Suma de 3 a 4 puntos de daño por golpe y a veces hace sangrar. 8 cargas, 40 segundos.
 
 [NPC9000]
 Name=Maestro Carpintero y Leñador <Carpintería y Tala>
