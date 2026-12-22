@@ -14939,17 +14939,17 @@ StaRequerido=100
 IconoIndex=35713
 
 [HECHIZO52]
-Nombre=Ráfaga Ígnea
-Desc=Causes 125 to 145 hit points to the target.
+Nombre=Fulgor Ígneo
+Desc=Causes 20 to 30 hit points to the creature you select.
 PalabrasMagicas=IGNÎS XAR
-HechizeroMsg=You casted Gust of Fire on
-TargetMsg=casted Gust of Fire on you
-PropioMsg=You casted Gust of Fire on yourself.
-Nombre=Gust of Fire
-MinSkill=100
-ManaRequerido=640
-StaRequerido=120
-IconoIndex=35696
+HechizeroMsg=You casted Fiery Glow on
+TargetMsg=casted Fiery Glow on you
+PropioMsg=You casted Fiery Glow on yourself.
+Nombre=Fiery Glow
+MinSkill=45
+ManaRequerido=60
+StaRequerido=40
+IconoIndex=99374
 
 [HECHIZO53]
 Nombre=Apocalipsis
@@ -17808,7 +17808,7 @@ StaRequerido=50
 
 [HECHIZO427]
 Nombre=Golpe Ígneo
-Desc=Causes 30 to 38 hit points and leaves the target with a Minor Burn.
+Desc=Causes 34 to 42 hit points and leaves the target with a Minor Burn.
 PalabrasMagicas=IGNIS FERRUM
 HechizeroMsg=You casted Fiery Strike on
 TargetMsg=casted Fiery Strike on you.
@@ -17835,7 +17835,7 @@ CoolDown=6
 
 [HECHIZO429]
 Nombre=Salpicadura Ácida
-Desc=Causes 34 to 42 hit points and leaves the target with Minor Corrosion.
+Desc=Causes 38 to 46 hit points and leaves the target with Minor Corrosion.
 PalabrasMagicas=ACIDUM VED
 HechizeroMsg=You casted Acid Splash on
 TargetMsg=casted Acid Splash on you.
@@ -17848,7 +17848,7 @@ StaRequerido=50
 
 [HECHIZO430]
 Nombre=Tajo Sangrante
-Desc=Causes 30 to 36 hit points and leaves the target with Minor Bleeding, stacking up to 3 times.
+Desc=Causes 34 to 40 hit points and leaves the target with Minor Bleeding, stacking up to 3 times.
 PalabrasMagicas=SANGUIS FERRUM
 HechizeroMsg=You casted Bleeding Slash on
 TargetMsg=casted Bleeding Slash on you.
@@ -17861,7 +17861,7 @@ StaRequerido=50
 
 [HECHIZO431]
 Nombre=Combustión
-Desc=Causes 55 to 63 hit points and leaves the target Burning.
+Desc=Causes 62 to 70 hit points and leaves the target Burning.
 PalabrasMagicas=IGNIS MAXIMA
 HechizeroMsg=You casted Combustion on
 TargetMsg=casted Combustion on you.
@@ -17888,7 +17888,7 @@ CoolDown=10
 
 [HECHIZO433]
 Nombre=Vitriolo
-Desc=Causes 52 to 60 hit points and leaves the target Corroded.
+Desc=Causes 60 to 68 hit points and leaves the target Corroded.
 PalabrasMagicas=ACIDUM MAXIMA
 HechizeroMsg=You casted Vitriol on
 TargetMsg=casted Vitriol on you.
@@ -17923,7 +17923,7 @@ PropioMsg=You casted Toxic Cloud on yourself.
 Nombre=Toxic Cloud
 IconoIndex=35692
 MinSkill=90
-ManaRequerido=650
+ManaRequerido=350
 StaRequerido=130
 CoolDown=12
 
@@ -30037,7 +30037,7 @@ Valor=0
 
 [OBJ1681]
 Name=Fiery Glow
-Texto=Deals between 35 to 50 damage to the NPC you select.
+Texto=Deals between 20 to 30 damage to the NPC you select.
 GrhIndex=609
 ObjType=24
 Valor=36000
@@ -64249,7 +64249,7 @@ Name=Fiery Strike
 GrhIndex=609
 ObjType=24
 Valor=80000
-Texto=Causes 30 to 38 hit points and leaves the target with a Minor Burn.
+Texto=Causes 34 to 42 hit points and leaves the target with a Minor Burn.
 
 [OBJ9240]
 Name=Frost Lance
@@ -64263,21 +64263,21 @@ Name=Acid Splash
 GrhIndex=609
 ObjType=24
 Valor=90000
-Texto=Causes 34 to 42 hit points and leaves the target with Minor Corrosion.
+Texto=Causes 38 to 46 hit points and leaves the target with Minor Corrosion.
 
 [OBJ9242]
 Name=Bleeding Slash
 GrhIndex=609
 ObjType=24
 Valor=80000
-Texto=Causes 30 to 36 hit points and leaves the target with Minor Bleeding, stacking up to 3 times.
+Texto=Causes 34 to 40 hit points and leaves the target with Minor Bleeding, stacking up to 3 times.
 
 [OBJ9243]
 Name=Combustion
 GrhIndex=609
 ObjType=24
 Valor=1200000
-Texto=Causes 55 to 63 hit points and leaves the target Burning.
+Texto=Causes 62 to 70 hit points and leaves the target Burning.
 
 [OBJ9244]
 Name=Glacial Embrace
@@ -64291,7 +64291,7 @@ Name=Vitriol
 GrhIndex=609
 ObjType=24
 Valor=1000000
-Texto=Causes 52 to 60 hit points and leaves the target Corroded.
+Texto=Causes 60 to 68 hit points and leaves the target Corroded.
 
 [OBJ9246]
 Name=Blizzard
@@ -64304,7 +64304,7 @@ Texto=Causes 28 to 34 hit points to everyone in a 3x3 area and leaves Slight Fre
 Name=Toxic Cloud
 GrhIndex=609
 ObjType=24
-Valor=1500000
+Valor=700000
 Texto=Poisons everyone in a 3x3 area with Minor Poison for 12 seconds.
 
 [OBJ9248]
