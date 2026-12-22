@@ -14928,16 +14928,17 @@ StaRequerido=100
 IconoIndex=35713
 
 [HECHIZO52]
-Nombre=Ráfaga Ígnea
-Desc=Causa 125 a 145 puntos de daño a la víctima.
+Nombre=Fulgor Ígneo
+Desc=Causa de 20 a 30 puntos de daño a la criatura que selecciones.
 PalabrasMagicas=IGNÎS XAR
-HechizeroMsg=Has lanzado Ráfaga ígnea sobre
-TargetMsg=lanzó Ráfaga ígnea vos.
-PropioMsg=Has lanzado una ráfaga ígnea sobre ti.
-MinSkill=100
-ManaRequerido=640
-StaRequerido=120
-IconoIndex=35696
+HechizeroMsg=Has lanzado Fulgor Ígneo sobre
+TargetMsg=lanzó Fulgor Ígneo sobre vos.
+PropioMsg=Has lanzado Fulgor Ígneo sobre ti.
+Nombre=Fulgor Igneo
+MinSkill=45
+ManaRequerido=60
+StaRequerido=40
+IconoIndex=99374
 
 [HECHIZO53]
 Nombre=Apocalipsis
@@ -17708,7 +17709,7 @@ StaRequerido=50
 
 [HECHIZO427]
 Nombre=Golpe Ígneo
-Desc=Causa de 30 a 38 puntos de daño y deja al objetivo con Quemadura Menor.
+Desc=Causa de 34 a 42 puntos de daño y deja al objetivo con Quemadura Menor.
 PalabrasMagicas=IGNIS FERRUM
 HechizeroMsg=Has lanzado Golpe Ígneo sobre
 TargetMsg=lanzó Golpe Ígneo sobre vos.
@@ -17735,7 +17736,7 @@ CoolDown=6
 
 [HECHIZO429]
 Nombre=Salpicadura Ácida
-Desc=Causa de 34 a 42 puntos de daño y deja al objetivo con Corrosión Menor.
+Desc=Causa de 38 a 46 puntos de daño y deja al objetivo con Corrosión Menor.
 PalabrasMagicas=ACIDUM VED
 HechizeroMsg=Has lanzado Salpicadura Ácida sobre
 TargetMsg=lanzó Salpicadura Ácida sobre vos.
@@ -17748,7 +17749,7 @@ StaRequerido=50
 
 [HECHIZO430]
 Nombre=Tajo Sangrante
-Desc=Causa de 30 a 36 puntos de daño y deja al objetivo con Sangrado Menor, que se acumula hasta 3 veces.
+Desc=Causa de 34 a 40 puntos de daño y deja al objetivo con Sangrado Menor, que se acumula hasta 3 veces.
 PalabrasMagicas=SANGUIS FERRUM
 HechizeroMsg=Has lanzado Tajo Sangrante sobre
 TargetMsg=lanzó Tajo Sangrante sobre vos.
@@ -17761,7 +17762,7 @@ StaRequerido=50
 
 [HECHIZO431]
 Nombre=Combustión
-Desc=Causa de 55 a 63 puntos de daño y deja al objetivo con Quemadura.
+Desc=Causa de 62 a 70 puntos de daño y deja al objetivo con Quemadura.
 PalabrasMagicas=IGNIS MAXIMA
 HechizeroMsg=Has lanzado Combustión sobre
 TargetMsg=lanzó Combustión sobre vos.
@@ -17788,7 +17789,7 @@ CoolDown=10
 
 [HECHIZO433]
 Nombre=Vitriolo
-Desc=Causa de 52 a 60 puntos de daño y deja al objetivo con Corrosión.
+Desc=Causa de 60 a 68 puntos de daño y deja al objetivo con Corrosión.
 PalabrasMagicas=ACIDUM MAXIMA
 HechizeroMsg=Has lanzado Vitriolo sobre
 TargetMsg=lanzó Vitriolo sobre vos.
@@ -17823,7 +17824,7 @@ PropioMsg=Has lanzado Nube Tóxica sobre ti.
 Nombre=Nuage Toxique
 IconoIndex=35692
 MinSkill=90
-ManaRequerido=650
+ManaRequerido=350
 StaRequerido=130
 CoolDown=12
 
@@ -29937,7 +29938,7 @@ Valor=0
 
 [OBJ1681]
 Name=Fulgor Igneo
-Texto=Il provoque entre 35 et 50 points de dégâts au NPC que les sélections.
+Texto=Il provoque entre 20 et 30 points de dégâts au NPC que vous sélectionnez.
 GrhIndex=609
 ObjType=24
 Valor=36000
@@ -64147,7 +64148,7 @@ Name=Frappe Ignée
 GrhIndex=609
 ObjType=24
 Valor=80000
-Texto=Causa de 30 a 38 puntos de daño y deja al objetivo con Quemadura Menor.
+Texto=Causa de 34 a 42 puntos de daño y deja al objetivo con Quemadura Menor.
 
 [OBJ9240]
 Name=Lance de Givre
@@ -64161,21 +64162,21 @@ Name=Éclaboussure Acide
 GrhIndex=609
 ObjType=24
 Valor=90000
-Texto=Causa de 34 a 42 puntos de daño y deja al objetivo con Corrosión Menor.
+Texto=Causa de 38 a 46 puntos de daño y deja al objetivo con Corrosión Menor.
 
 [OBJ9242]
 Name=Entaille Sanglante
 GrhIndex=609
 ObjType=24
 Valor=80000
-Texto=Causa de 30 a 36 puntos de daño y deja al objetivo con Sangrado Menor, que se acumula hasta 3 veces.
+Texto=Causa de 34 a 40 puntos de daño y deja al objetivo con Sangrado Menor, que se acumula hasta 3 veces.
 
 [OBJ9243]
 Name=Combustion
 GrhIndex=609
 ObjType=24
 Valor=1200000
-Texto=Causa de 55 a 63 puntos de daño y deja al objetivo con Quemadura.
+Texto=Causa de 62 a 70 puntos de daño y deja al objetivo con Quemadura.
 
 [OBJ9244]
 Name=Étreinte Glaciale
@@ -64189,7 +64190,7 @@ Name=Vitriol
 GrhIndex=609
 ObjType=24
 Valor=1000000
-Texto=Causa de 52 a 60 puntos de daño y deja al objetivo con Corrosión.
+Texto=Causa de 60 a 68 puntos de daño y deja al objetivo con Corrosión.
 
 [OBJ9246]
 Name=Blizzard
@@ -64202,7 +64203,7 @@ Texto=Causa de 28 a 34 puntos de daño a todos en un área de 3x3 y deja Congela
 Name=Nuage Toxique
 GrhIndex=609
 ObjType=24
-Valor=1500000
+Valor=700000
 Texto=Envenena a todos en un área de 3x3 con Veneno Menor durante 12 segundos.
 
 [OBJ9248]

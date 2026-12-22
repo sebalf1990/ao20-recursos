@@ -69212,13 +69212,13 @@ ObjType=24
 Valor=36000
 SPELLINDEX=52
 en_Name=Fiery Glow
-en_Texto=Deals between 35 to 50 damage to the NPC you select.
+en_Texto=Deals between 20 to 30 damage to the NPC you select.
 fr_Name=Fulgor Igneo
-fr_Texto=Il provoque entre 35 et 50 points de dégâts au NPC que les sélections.
+fr_Texto=Il provoque entre 20 et 30 points de dégâts au NPC que vous sélectionnez.
 it_Name=Fulgor Ineceo
-it_Texto=Causa tra 35 e 50 punti di danno al NPC che selezioni.
+it_Texto=Causa tra 20 e 30 punti di danno al NPC che selezioni.
 pt_Name=Fulgor Igneo
-pt_Texto=Isso causa entre 35 e 50 pontos de dano ao NPC que seleções.
+pt_Texto=Causa entre 20 e 30 pontos de dano ao NPC que você selecionar.
 Crucial=1
 HechizoIndex=52
 CP1=CAZADOR
@@ -85510,8 +85510,8 @@ CP8=CAZADOR
 CP9=LADRON
 CP10=PIRATA
 CP11=TRABAJADOR
-Texto=Causa de 30 a 38 puntos de daño y deja al objetivo con Quemadura Menor.
-en_texto=Causes 30 to 38 hit points and leaves the target with a Minor Burn.
+Texto=Causa de 34 a 42 puntos de daño y deja al objetivo con Quemadura Menor.
+en_texto=Causes 34 to 42 hit points and leaves the target with a Minor Burn.
 
 [OBJ9240] 'Hechizos elementales y venenos (plan 2026-12-21)
 Name=Lanza de Escarcha
@@ -85561,8 +85561,8 @@ CP8=CAZADOR
 CP9=LADRON
 CP10=PIRATA
 CP11=TRABAJADOR
-Texto=Causa de 34 a 42 puntos de daño y deja al objetivo con Corrosión Menor.
-en_texto=Causes 34 to 42 hit points and leaves the target with Minor Corrosion.
+Texto=Causa de 38 a 46 puntos de daño y deja al objetivo con Corrosión Menor.
+en_texto=Causes 38 to 46 hit points and leaves the target with Minor Corrosion.
 
 [OBJ9242] 'Hechizos elementales y venenos (plan 2026-12-21)
 Name=Tajo Sangrante
@@ -85586,8 +85586,8 @@ CP7=CAZADOR
 CP8=LADRON
 CP9=PIRATA
 CP10=TRABAJADOR
-Texto=Causa de 30 a 36 puntos de daño y deja al objetivo con Sangrado Menor, que se acumula hasta 3 veces.
-en_texto=Causes 30 to 36 hit points and leaves the target with Minor Bleeding, stacking up to 3 times.
+Texto=Causa de 34 a 40 puntos de daño y deja al objetivo con Sangrado Menor, que se acumula hasta 3 veces.
+en_texto=Causes 34 to 40 hit points and leaves the target with Minor Bleeding, stacking up to 3 times.
 
 [OBJ9243] 'Hechizos elementales y venenos (plan 2026-12-21)
 Name=Combustión
@@ -85612,8 +85612,8 @@ CP8=CAZADOR
 CP9=LADRON
 CP10=PIRATA
 CP11=TRABAJADOR
-Texto=Causa de 55 a 63 puntos de daño y deja al objetivo con Quemadura.
-en_texto=Causes 55 to 63 hit points and leaves the target Burning.
+Texto=Causa de 62 a 70 puntos de daño y deja al objetivo con Quemadura.
+en_texto=Causes 62 to 70 hit points and leaves the target Burning.
 
 [OBJ9244] 'Hechizos elementales y venenos (plan 2026-12-21)
 Name=Abrazo Glacial
@@ -85663,8 +85663,8 @@ CP8=CAZADOR
 CP9=LADRON
 CP10=PIRATA
 CP11=TRABAJADOR
-Texto=Causa de 52 a 60 puntos de daño y deja al objetivo con Corrosión.
-en_texto=Causes 52 to 60 hit points and leaves the target Corroded.
+Texto=Causa de 60 a 68 puntos de daño y deja al objetivo con Corrosión.
+en_texto=Causes 60 to 68 hit points and leaves the target Corroded.
 
 [OBJ9246] 'Hechizos elementales y venenos (plan 2026-12-21)
 Name=Ventisca
@@ -85701,7 +85701,7 @@ it_Name=Nube Tossica
 GrhIndex=609
 ObjType=24
 HechizoIndex=435
-Valor=1500000
+Valor=700000
 MinELV=32
 Crucial=1
 CP1=MAGO
