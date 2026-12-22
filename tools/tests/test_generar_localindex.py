@@ -117,6 +117,7 @@ class GenerarLocalindexTest(unittest.TestCase):
         for name, text in [("obj.dat", OBJ_DAT), ("npcs.dat", NPC_DAT),
                            ("quests.dat", QUESTS_DAT), ("hechizos.dat", HECHIZOS_DAT)]:
             (base / "Dat" / name).write_bytes(text.encode("cp1252"))
+        (base / "DataVersion.txt").write_bytes(b"7\r\n")
         gen.main(str(base))
         self.base = base
 
@@ -128,6 +129,23 @@ class GenerarLocalindexTest(unittest.TestCase):
 
     def keys_upper(self, lang: str, section: str) -> list[str]:
         return [k.upper() for k, _ in self.out(lang)[section]]
+
+    def test_data_version_reaches_every_language(self) -> None:
+        for lang in ["sp", "en", "pt", "fr", "it"]:
+            self.assertEqual(dict(self.out(lang)["INIT"]).get("DATAVERSION"), "7", lang)
+
+    def test_missing_or_invalid_data_version_stops_without_writing(self) -> None:
+        source = self.base / "DataVersion.txt"
+        index = self.base / "init" / "sp_localindex.dat"
+        before = index.read_bytes()
+        for bad in [b"", b"0", b"-3", b"abc", b"1.5", b"12345678901"]:
+            source.write_bytes(bad)
+            with self.assertRaises(SystemExit, msg=repr(bad)):
+                gen.main(str(self.base))
+        source.unlink()
+        with self.assertRaises(SystemExit):
+            gen.main(str(self.base))
+        self.assertEqual(index.read_bytes(), before)
 
     def test_no_key_appears_twice_ignoring_case(self) -> None:
         for lang in ["sp", "en", "pt", "fr", "it"]:

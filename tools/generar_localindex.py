@@ -2,6 +2,20 @@ import os
 import configparser
 import re
 
+def leer_data_version(carpeta_base):
+    """Data version shipped to the client in [INIT] DATAVERSION and sent at login; the server can reject
+    older ones (ClienteDatosMinimo). Missing or invalid must stop: without it every client looks outdated."""
+    ruta = os.path.join(carpeta_base, "DataVersion.txt")
+    try:
+        with open(ruta, encoding="latin-1") as f:
+            texto = f.read().strip()
+    except OSError:
+        raise SystemExit(f"ERROR: missing {ruta}")
+    if not re.fullmatch(r"[1-9][0-9]{0,8}", texto):
+        raise SystemExit(f"ERROR: {ruta} must hold one positive integer, got {texto!r}")
+    return texto
+
+
 def main(carpeta_base=None):
     # === CONFIGURACIÓN ===
     # Get the script's directory and navigate to find the correct base folder
@@ -32,6 +46,7 @@ def main(carpeta_base=None):
     if not os.path.exists(CARPETA_INIT):
         print(f"ERROR: Init directory not found at {CARPETA_INIT}")
         return
+    DATA_VERSION = leer_data_version(CARPETA_BASE)
     IDIOMAS = ["sp", "en", "pt", "fr", "it"]
     ARCHIVOS_IDIOMA = {
         "msg": "LocalMsg.dat",
@@ -299,6 +314,7 @@ def main(carpeta_base=None):
             mapas_valor = "750"
 
         datos_idioma[lang]["INIT"] = {
+            "DATAVERSION": DATA_VERSION,
             "NUMEROHECHIZO": extraer_valor_txt(os.path.join(CARPETA_DAT, "hechizos.dat"), "NumeroHechizos"),
             "NUMLOCALEMSG": extraer_valor_txt(ruta_msg, f"NumLocale{lang.upper()}_Msg") if ruta_msg else "0",
             "NUMMAPAS": mapas_valor,
