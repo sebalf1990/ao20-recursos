@@ -1,9 +1,9 @@
 [INIT]
-NUMEROHECHIZO=425
+NUMEROHECHIZO=447
 NUMLOCALEMSG=9094
 NUMMAPAS=750
 NUMNPCS=9063
-NUMOBJS=9237
+NUMOBJS=9259
 NUMQUESTS=906
 NUMSUGERENCIAS=6
 
@@ -4461,7 +4461,7 @@ Body=901
 Head=118
 NpcType=0
 Comercia=1
-NROITEMS=27
+NROITEMS=40
 Obj1=2765-100
 Obj2=2764-100
 Obj3=2763-100
@@ -10130,7 +10130,7 @@ Body=6210
 Head=0
 NpcType=0
 Comercia=1
-NROITEMS=27
+NROITEMS=40
 Obj1=2765-100
 Obj2=2764-100
 Obj3=2763-100
@@ -10253,7 +10253,7 @@ Body=6239
 Head=0
 NpcType=0
 Comercia=1
-NROITEMS=27
+NROITEMS=40
 Obj1=2763-100
 Obj2=2764-100
 Obj3=2766-100
@@ -10325,7 +10325,7 @@ Body=430
 Head=0
 NpcType=0
 Comercia=1
-NROITEMS=14
+NROITEMS=23
 Obj1=1651-100
 Obj2=1655-100
 Obj3=1654-100
@@ -10364,7 +10364,7 @@ Body=453
 Head=0
 NpcType=0
 Comercia=1
-NROITEMS=19
+NROITEMS=28
 Obj1=1655-100
 Obj2=1654-100
 Obj3=1651-100
@@ -11441,7 +11441,7 @@ Body=457
 Head=0
 NpcType=0
 Comercia=1
-NROITEMS=10
+NROITEMS=23
 Obj1=2763-100
 Obj2=2764-100
 Obj3=2766-100
@@ -13036,7 +13036,7 @@ Body=6238
 Head=0
 NpcType=0
 Comercia=1
-NROITEMS=36
+NROITEMS=41
 Obj1=2765-100
 Obj2=2763-100
 Obj3=2764-100
@@ -13194,7 +13194,7 @@ Body=6237
 Head=0
 NpcType=0
 Comercia=1
-NROITEMS=36
+NROITEMS=41
 Obj1=2765-1000
 Obj2=2763-100
 Obj3=2764-100
@@ -14456,7 +14456,7 @@ StaRequerido=400
 
 [HECHIZO11]
 Nombre=Curar veneno
-Desc=Cures poison on the selected character.
+Desc=Cures common poison and Minor Poison on the selected character. Does not remove Hemotoxin or Neurotoxin.
 PalabrasMagicas=NIHIL VED
 HechizeroMsg=You have cured
 TargetMsg=has cured your poisoning.
@@ -17792,6 +17792,297 @@ IconoIndex=49098
 Nombre=Receta: Espinas Legendarias
 Desc=¡Ya puedes forjar la Coraza de Púas de Acero, la Casaca de Espinas Negra, el Yelmo de Púas de Acero y la Égida de Espinas!
 IconoIndex=49099
+
+[HECHIZO426]
+Nombre=Llamarada
+Desc=Causes 36 to 44 hit points and leaves the target with a Minor Burn.
+PalabrasMagicas=IGNIS VED
+HechizeroMsg=You casted Flare on
+TargetMsg=casted Flare on you.
+PropioMsg=You casted Flare on yourself.
+Nombre=Flare
+IconoIndex=35691
+MinSkill=65
+ManaRequerido=170
+StaRequerido=50
+
+[HECHIZO427]
+Nombre=Golpe Ígneo
+Desc=Causes 30 to 38 hit points and leaves the target with a Minor Burn.
+PalabrasMagicas=IGNIS FERRUM
+HechizeroMsg=You casted Fiery Strike on
+TargetMsg=casted Fiery Strike on you.
+PropioMsg=You casted Fiery Strike on yourself.
+Nombre=Fiery Strike
+IconoIndex=35691
+MinSkill=62
+ManaRequerido=150
+StaRequerido=50
+
+[HECHIZO428]
+Nombre=Lanza de Escarcha
+Desc=Causes 34 to 42 hit points and leaves the target with Minor Freezing.
+PalabrasMagicas=GLACIES HASTA
+HechizeroMsg=You casted Frost Lance on
+TargetMsg=casted Frost Lance on you.
+PropioMsg=You casted Frost Lance on yourself.
+Nombre=Frost Lance
+IconoIndex=32417
+MinSkill=70
+ManaRequerido=190
+StaRequerido=50
+CoolDown=6
+
+[HECHIZO429]
+Nombre=Salpicadura Ácida
+Desc=Causes 34 to 42 hit points and leaves the target with Minor Corrosion.
+PalabrasMagicas=ACIDUM VED
+HechizeroMsg=You casted Acid Splash on
+TargetMsg=casted Acid Splash on you.
+PropioMsg=You casted Acid Splash on yourself.
+Nombre=Acid Splash
+IconoIndex=32442
+MinSkill=70
+ManaRequerido=190
+StaRequerido=50
+
+[HECHIZO430]
+Nombre=Tajo Sangrante
+Desc=Causes 30 to 36 hit points and leaves the target with Minor Bleeding, stacking up to 3 times.
+PalabrasMagicas=SANGUIS FERRUM
+HechizeroMsg=You casted Bleeding Slash on
+TargetMsg=casted Bleeding Slash on you.
+PropioMsg=You casted Bleeding Slash on yourself.
+Nombre=Bleeding Slash
+IconoIndex=35729
+MinSkill=62
+ManaRequerido=150
+StaRequerido=50
+
+[HECHIZO431]
+Nombre=Combustión
+Desc=Causes 55 to 63 hit points and leaves the target Burning.
+PalabrasMagicas=IGNIS MAXIMA
+HechizeroMsg=You casted Combustion on
+TargetMsg=casted Combustion on you.
+PropioMsg=You casted Combustion on yourself.
+Nombre=Combustion
+IconoIndex=35691
+MinSkill=90
+ManaRequerido=500
+StaRequerido=110
+
+[HECHIZO432]
+Nombre=Abrazo Glacial
+Desc=Causes 48 to 56 hit points and leaves the target Frozen.
+PalabrasMagicas=GLACIES MAXIMA
+HechizeroMsg=You casted Glacial Embrace on
+TargetMsg=casted Glacial Embrace on you.
+PropioMsg=You casted Glacial Embrace on yourself.
+Nombre=Glacial Embrace
+IconoIndex=32417
+MinSkill=90
+ManaRequerido=480
+StaRequerido=110
+CoolDown=10
+
+[HECHIZO433]
+Nombre=Vitriolo
+Desc=Causes 52 to 60 hit points and leaves the target Corroded.
+PalabrasMagicas=ACIDUM MAXIMA
+HechizeroMsg=You casted Vitriol on
+TargetMsg=casted Vitriol on you.
+PropioMsg=You casted Vitriol on yourself.
+Nombre=Vitriol
+IconoIndex=32442
+MinSkill=90
+ManaRequerido=480
+StaRequerido=110
+
+[HECHIZO434]
+Nombre=Ventisca
+Desc=Causes 28 to 34 hit points to everyone in a 3x3 area and leaves Slight Freezing.
+PalabrasMagicas=GLACIES TEMPESTAS
+HechizeroMsg=You casted Blizzard on
+TargetMsg=casted Blizzard on you.
+PropioMsg=You casted Blizzard on yourself.
+Nombre=Blizzard
+IconoIndex=32417
+MinSkill=95
+ManaRequerido=750
+StaRequerido=150
+CoolDown=10
+
+[HECHIZO435]
+Nombre=Nube Tóxica
+Desc=Poisons everyone in a 3x3 area with Minor Poison for 12 seconds.
+PalabrasMagicas=NUBES VENENUM
+HechizeroMsg=You casted Toxic Cloud on
+TargetMsg=casted Toxic Cloud on you.
+PropioMsg=You casted Toxic Cloud on yourself.
+Nombre=Toxic Cloud
+IconoIndex=35692
+MinSkill=90
+ManaRequerido=650
+StaRequerido=130
+CoolDown=12
+
+[HECHIZO436]
+Nombre=Dardo Venenoso
+Desc=Poisons the target with Minor Poison for 12 seconds.
+PalabrasMagicas=VENENUM VED
+HechizeroMsg=You casted Poison Dart on
+TargetMsg=casted Poison Dart on you.
+PropioMsg=You casted Poison Dart on yourself.
+Nombre=Poison Dart
+IconoIndex=35692
+MinSkill=35
+ManaRequerido=60
+StaRequerido=15
+
+[HECHIZO437]
+Nombre=Hemotoxina
+Desc=Applies Hemotoxin for 16 seconds. Each recast stacks more damage, up to 4 times.
+PalabrasMagicas=VENENUM SANGUIS
+HechizeroMsg=You casted Hemotoxin on
+TargetMsg=casted Hemotoxin on you.
+PropioMsg=You casted Hemotoxin on yourself.
+Nombre=Hemotoxin
+IconoIndex=35692
+MinSkill=70
+ManaRequerido=120
+StaRequerido=30
+
+[HECHIZO438]
+Nombre=Neurotoxina
+Desc=For 10 seconds lowers the aim, evasion and mana regeneration of the target, and may make spells fail.
+PalabrasMagicas=VENENUM MENTIS
+HechizeroMsg=You casted Neurotoxin on
+TargetMsg=casted Neurotoxin on you.
+PropioMsg=You casted Neurotoxin on yourself.
+Nombre=Neurotoxin
+IconoIndex=35692
+MinSkill=80
+ManaRequerido=300
+StaRequerido=70
+CoolDown=20
+
+[HECHIZO439]
+Nombre=Envenenar Arma
+Desc=Coats the weapon with Minor Poison: 8 charges, 60% per hit, 60 seconds.
+PalabrasMagicas=VENENUM FERRUM
+HechizeroMsg=You casted Poison Weapon on
+TargetMsg=casted Poison Weapon on you.
+PropioMsg=You casted Poison Weapon on yourself.
+Nombre=Poison Weapon
+IconoIndex=35692
+MinSkill=50
+ManaRequerido=120
+StaRequerido=30
+
+[HECHIZO440]
+Nombre=Hoja de Hemotoxina
+Desc=Coats the weapon with Hemotoxin: 8 charges, 50% per hit, 60 seconds.
+PalabrasMagicas=VENENUM SANGUIS FERRUM
+HechizeroMsg=You casted Hemotoxin Blade on
+TargetMsg=casted Hemotoxin Blade on you.
+PropioMsg=You casted Hemotoxin Blade on yourself.
+Nombre=Hemotoxin Blade
+IconoIndex=35692
+MinSkill=75
+ManaRequerido=250
+StaRequerido=60
+
+[HECHIZO441]
+Nombre=Hoja de Neurotoxina
+Desc=Coats the weapon with Neurotoxin: 5 charges, 50% per hit, 60 seconds.
+PalabrasMagicas=VENENUM MENTIS FERRUM
+HechizeroMsg=You casted Neurotoxin Blade on
+TargetMsg=casted Neurotoxin Blade on you.
+PropioMsg=You casted Neurotoxin Blade on yourself.
+Nombre=Neurotoxin Blade
+IconoIndex=35692
+MinSkill=85
+ManaRequerido=320
+StaRequerido=70
+
+[HECHIZO442]
+Nombre=Purificación
+Desc=Cleanses every toxin from the selected character.
+PalabrasMagicas=PURGA VENENUM
+HechizeroMsg=You casted Purification on
+TargetMsg=casted Purification on you.
+PropioMsg=You casted Purification on yourself.
+Nombre=Purification
+IconoIndex=35684
+MinSkill=60
+ManaRequerido=150
+StaRequerido=30
+
+[HECHIZO443]
+Nombre=Encantar Arma: Fuego
+Desc=Adds 3 to 4 hit points per hit and may burn. 8 charges, 40 seconds.
+PalabrasMagicas=FERRUM IGNIS
+HechizeroMsg=You casted Enchant Weapon: Fire on
+TargetMsg=casted Enchant Weapon: Fire on you.
+PropioMsg=You casted Enchant Weapon: Fire on yourself.
+Nombre=Enchant Weapon: Fire
+IconoIndex=35691
+MinSkill=55
+ManaRequerido=130
+StaRequerido=30
+
+[HECHIZO444]
+Nombre=Encantar Arma: Escarcha
+Desc=Adds 3 to 4 hit points per hit and may freeze. 8 charges, 40 seconds.
+PalabrasMagicas=FERRUM GLACIES
+HechizeroMsg=You casted Enchant Weapon: Frost on
+TargetMsg=casted Enchant Weapon: Frost on you.
+PropioMsg=You casted Enchant Weapon: Frost on yourself.
+Nombre=Enchant Weapon: Frost
+IconoIndex=32417
+MinSkill=55
+ManaRequerido=130
+StaRequerido=30
+
+[HECHIZO445]
+Nombre=Encantar Arma: Ácido
+Desc=Adds 3 to 4 hit points per hit and may corrode. 8 charges, 40 seconds.
+PalabrasMagicas=FERRUM ACIDUM
+HechizeroMsg=You casted Enchant Weapon: Acid on
+TargetMsg=casted Enchant Weapon: Acid on you.
+PropioMsg=You casted Enchant Weapon: Acid on yourself.
+Nombre=Enchant Weapon: Acid
+IconoIndex=32442
+MinSkill=55
+ManaRequerido=130
+StaRequerido=30
+
+[HECHIZO446]
+Nombre=Encantar Arma: Arcano
+Desc=Adds 4 to 6 hit points per hit. 8 charges, 40 seconds.
+PalabrasMagicas=FERRUM ARCANUM
+HechizeroMsg=You casted Enchant Weapon: Arcane on
+TargetMsg=casted Enchant Weapon: Arcane on you.
+PropioMsg=You casted Enchant Weapon: Arcane on yourself.
+Nombre=Enchant Weapon: Arcane
+IconoIndex=32408
+MinSkill=55
+ManaRequerido=130
+StaRequerido=30
+
+[HECHIZO447]
+Nombre=Encantar Arma: Sangrado
+Desc=Adds 3 to 4 hit points per hit and may cause bleeding. 8 charges, 40 seconds.
+PalabrasMagicas=FERRUM SANGUIS
+HechizeroMsg=You casted Enchant Weapon: Bleeding on
+TargetMsg=casted Enchant Weapon: Bleeding on you.
+PropioMsg=You casted Enchant Weapon: Bleeding on yourself.
+Nombre=Enchant Weapon: Bleeding
+IconoIndex=35729
+MinSkill=55
+ManaRequerido=130
+StaRequerido=30
 
 [OBJ1]
 Name=Red Apple
@@ -63945,6 +64236,160 @@ GrhIndex=969
 ObjType=21
 Valor=0
 Texto=Amuleto de prueba: suma 25% al daño magico.
+
+[OBJ9238]
+Name=Flare
+GrhIndex=609
+ObjType=24
+Valor=75000
+Texto=Causes 36 to 44 hit points and leaves the target with a Minor Burn.
+
+[OBJ9239]
+Name=Fiery Strike
+GrhIndex=609
+ObjType=24
+Valor=80000
+Texto=Causes 30 to 38 hit points and leaves the target with a Minor Burn.
+
+[OBJ9240]
+Name=Frost Lance
+GrhIndex=609
+ObjType=24
+Valor=90000
+Texto=Causes 34 to 42 hit points and leaves the target with Minor Freezing.
+
+[OBJ9241]
+Name=Acid Splash
+GrhIndex=609
+ObjType=24
+Valor=90000
+Texto=Causes 34 to 42 hit points and leaves the target with Minor Corrosion.
+
+[OBJ9242]
+Name=Bleeding Slash
+GrhIndex=609
+ObjType=24
+Valor=80000
+Texto=Causes 30 to 36 hit points and leaves the target with Minor Bleeding, stacking up to 3 times.
+
+[OBJ9243]
+Name=Combustion
+GrhIndex=609
+ObjType=24
+Valor=1200000
+Texto=Causes 55 to 63 hit points and leaves the target Burning.
+
+[OBJ9244]
+Name=Glacial Embrace
+GrhIndex=609
+ObjType=24
+Valor=1100000
+Texto=Causes 48 to 56 hit points and leaves the target Frozen.
+
+[OBJ9245]
+Name=Vitriol
+GrhIndex=609
+ObjType=24
+Valor=1000000
+Texto=Causes 52 to 60 hit points and leaves the target Corroded.
+
+[OBJ9246]
+Name=Blizzard
+GrhIndex=609
+ObjType=24
+Valor=1800000
+Texto=Causes 28 to 34 hit points to everyone in a 3x3 area and leaves Slight Freezing.
+
+[OBJ9247]
+Name=Toxic Cloud
+GrhIndex=609
+ObjType=24
+Valor=1500000
+Texto=Poisons everyone in a 3x3 area with Minor Poison for 12 seconds.
+
+[OBJ9248]
+Name=Poison Dart
+GrhIndex=609
+ObjType=24
+Valor=25000
+Texto=Poisons the target with Minor Poison for 12 seconds.
+
+[OBJ9249]
+Name=Hemotoxin
+GrhIndex=609
+ObjType=24
+Valor=150000
+Texto=Applies Hemotoxin for 16 seconds. Each recast stacks more damage, up to 4 times.
+
+[OBJ9250]
+Name=Neurotoxin
+GrhIndex=609
+ObjType=24
+Valor=400000
+Texto=For 10 seconds lowers the aim, evasion and mana regeneration of the target, and may make spells fail.
+
+[OBJ9251]
+Name=Poison Weapon
+GrhIndex=609
+ObjType=24
+Valor=60000
+Texto=Coats the weapon with Minor Poison: 8 charges, 60% per hit, 60 seconds.
+
+[OBJ9252]
+Name=Hemotoxin Blade
+GrhIndex=609
+ObjType=24
+Valor=250000
+Texto=Coats the weapon with Hemotoxin: 8 charges, 50% per hit, 60 seconds.
+
+[OBJ9253]
+Name=Neurotoxin Blade
+GrhIndex=609
+ObjType=24
+Valor=400000
+Texto=Coats the weapon with Neurotoxin: 5 charges, 50% per hit, 60 seconds.
+
+[OBJ9254]
+Name=Purification
+GrhIndex=609
+ObjType=24
+Valor=80000
+Texto=Cleanses every toxin from the selected character.
+
+[OBJ9255]
+Name=Enchant Weapon: Fire
+GrhIndex=609
+ObjType=24
+Valor=70000
+Texto=Adds 3 to 4 hit points per hit and may burn. 8 charges, 40 seconds.
+
+[OBJ9256]
+Name=Enchant Weapon: Frost
+GrhIndex=609
+ObjType=24
+Valor=70000
+Texto=Adds 3 to 4 hit points per hit and may freeze. 8 charges, 40 seconds.
+
+[OBJ9257]
+Name=Enchant Weapon: Acid
+GrhIndex=609
+ObjType=24
+Valor=70000
+Texto=Adds 3 to 4 hit points per hit and may corrode. 8 charges, 40 seconds.
+
+[OBJ9258]
+Name=Enchant Weapon: Arcane
+GrhIndex=609
+ObjType=24
+Valor=70000
+Texto=Adds 4 to 6 hit points per hit. 8 charges, 40 seconds.
+
+[OBJ9259]
+Name=Enchant Weapon: Bleeding
+GrhIndex=609
+ObjType=24
+Valor=70000
+Texto=Adds 3 to 4 hit points per hit and may cause bleeding. 8 charges, 40 seconds.
 
 [NPC9000]
 Name=Master Carpenter and Woodcutter <Carpentry and Woodcutting>
