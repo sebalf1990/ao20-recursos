@@ -23376,6 +23376,7 @@ MaxHP=1500
 MinHIT=18
 MaxHIT=28
 DEF=0
+Veneno=2
 PoderAtaque=65
 PoderEvasion=42
 MagicResistance=5
