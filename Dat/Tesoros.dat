@@ -16,19 +16,18 @@ Tesoro1=3140-1
 
 *********************************************************************
 [Regalos] 'Dubgeon
-CantidadMapas=12
+CantidadMapas=11
 Mapa1=293
 Mapa2=383
 Mapa3=309
 Mapa4=334
-Mapa5=284
+Mapa5=224
 Mapa6=51
 Mapa7=567
 Mapa8=297
 Mapa9=173
 Mapa10=401
 Mapa11=282
-Mapa12=224
 
 TiposDeRegalos=1
 Regalo1=3744-1
