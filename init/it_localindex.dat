@@ -7046,11 +7046,11 @@ BodyIdle=4337
 Ataque1=4336
 HP=180
 NpcType=0
-EXP=90
+EXP=135
 ORO=11
 MaxHIT=24
 MinHIT=13
-Nivel=8
+Nivel=12
 
 [NPC664]
 Name=Hotten
@@ -7060,12 +7060,12 @@ BodyIdle=4334
 Ataque1=4333
 HP=130
 Comercia=0
-EXP=65
+EXP=100
 ORO=8
 MaxHIT=20
 MinHIT=10
 NpcType=0
-Nivel=5
+Nivel=10
 
 [NPC666]
 Name=Elapidae
@@ -7075,12 +7075,12 @@ BodyIdle=4343
 Ataque1=4341
 HP=120
 Comercia=0
-EXP=60
+EXP=90
 ORO=7
 MaxHIT=20
 MinHIT=8
 NpcType=0
-Nivel=5
+Nivel=10
 
 [NPC668]
 Name=Scramer Acolito
@@ -64851,6 +64851,30 @@ Obj1=474-1
 Obj2=475-1
 Obj3=476-1
 
+[NPC9050]
+Name=Alacrán Gigante
+Body=5599
+Head=0
+BodyIdle=5598
+Ataque1=5600
+HP=2500
+Comercia=0
+NpcType=0
+Nivel=13
+MinHIT=30
+MaxHIT=45
+EXP=1875
+ORO=150
+DropCount=8
+Drop1=5997-1-3-6
+Drop2=1278-25-1-1
+Drop3=1715-25-1-1
+Drop4=165-25-1-1
+Drop5=401-25-1-1
+Drop6=1856-25-1-1
+Drop7=3466-25-1-1
+Drop8=1800-25-1-1
+
 [NAMEMAPA]
 mapa1Desc=Ciudad Neutral, entrada a Catacumbas
 mapa2=Bosque al sur de Ullathorpe
@@ -64862,6 +64886,7 @@ mapa5=Bosque norte de Ullathorpe
 mapa6=Bosque Central
 mapa6Desc=Entrada a Hormiguero
 mapa7=Bosque Central
+mapa8Desc=Entrada a Nido del Alacrán
 mapa8=Bosque al oeste de Ullathorpe
 mapa9=Bosque al oeste de Ullathorpe
 mapa9Desc=Extracción de Leña, entrada a Hormiguero
@@ -65816,6 +65841,12 @@ mapa751=Aldea de Santa
 mapa752=Laderas Heladas
 mapa1=Ullathorpe
 mapa773=Fondo del Castillo
+mapa774=Nido del Alacrán
+mapa774Desc=Zona de Entrenamiento (Nivel mínimo: 8 - Nivel máximo: 13)
+mapa775=Nido del Alacrán
+mapa775Desc=Zona de Entrenamiento (Nivel mínimo: 8 - Nivel máximo: 13)
+mapa776=Nido del Alacrán
+mapa776Desc=Zona de Entrenamiento (Nivel mínimo: 8 - Nivel máximo: 13)
 mapa900=Ribera del Alba
 mapa901=Bosque Hondo
 mapa902=Cripta Olvidada
